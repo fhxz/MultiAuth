@@ -1,0 +1,9 @@
+{
+  "service": "mock-sms-gateway",
+  "server_name": "sms-gateway.example.test",
+  "validity_days": 2,
+  "ca_file": "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/measurements/20261129-paper-optimization/sms-three-rounds/deployment/gateway/ca.pem",
+  "cert_file": "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/measurements/20261129-paper-optimization/sms-three-rounds/deployment/gateway/server.pem",
+  "key_file": "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/measurements/20261129-paper-optimization/sms-three-rounds/deployment/gateway/server.key",
+  "api_key_file": "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/measurements/20261129-paper-optimization/sms-three-rounds/deployment/gateway/api-key.txt"
+}

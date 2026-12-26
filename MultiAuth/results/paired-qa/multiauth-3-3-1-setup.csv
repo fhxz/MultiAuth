@@ -1,0 +1,2 @@
+scheme,t,n,network,tls,run,auth_cold_ms,auth_connect_ms,auth_setup_ms,registration_cold_ms,registration_compute_ms,registration_connect_ms,registration_tcp_max_ms,registration_tls_max_ms,registration_warm_ms
+multiauth,3,3,mpcauth,True,1,235.126522,89.01937,89.044505,87.451265,0.019804,66.879399,20.368436,25.794938,20.571189999999998

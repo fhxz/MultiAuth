@@ -1,0 +1,1 @@
+{"cert_file":"client.pem","deployment_file":"deployment.json","key_file":"client.key","peer_ca_file":"peer-ca.pem","schema":"sms-auth-client/v1"}

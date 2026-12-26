@@ -1,0 +1,84 @@
+# Paper ECDHE: local scalar multiplications; only point addition and conversion
+# run in MASCOT. Real mascot-offline.x material is consumed once with -F.
+from Compiler.types import sint, cint, longint, regint
+from Compiler.library import runtime_error_if, print_ln_to, print_ln
+from Compiler.floatingpoint import BITLT
+from Compiler import comparison, util
+N = int(program.args[1])
+P = 0xffffffff00000001000000000000000000000000ffffffffffffffffffffffff
+B3 = 3 * 0x5ac635d8aa3a93e7b3ebbd55769886bc651d06b0cc53b0f63bce3c3e27d2604b
+assert program.prime == P
+program.options.preserve_mem_order = True
+
+def p256_bits(a):
+    # Exact field decomposition (NO07 / MP-SPDZ BitDecFull), specialized only
+    # in rejection-sampling bounds. For this prime Pr[256-bit r >= P] < 2^-32.
+    # Two independent candidates fail with probability < 2^-64; fail closed.
+    # Conditional on acceptance the selected mask is EXACTLY uniform in F_P.
+    # Unlike the generic 40-attempt loop, file prep need not reserve 40 masks.
+    assert 2**256-P < 2**224
+    candidates=[[sint.get_random_bit() for _ in range(256)] for _ in range(2)]
+    accepted=[regint(BITLT(bits,util.bit_decompose(P),256).reveal()) for bits in candidates]
+    runtime_error_if(accepted[0]+accepted[1]==0,'random mask rejection limit')
+    bits=[accepted[0].if_else(x,y) for x,y in zip(*candidates)]
+    b=sint.bit_compose(bits)
+    cmodp=(a-b).reveal()
+    t=bits[0].bit_decompose_clear(P-cmodp,256)
+    c=longint(cmodp,256)
+    q=bits[0].long_one()-comparison.BitLTL_raw(bits,t)
+    reduced=[bits[0].clear_type.conv(cint(x)) for x in ((1<<256)+c-P).bit_decompose(256)]
+    direct=bits[0].bit_decompose_clear(cmodp,256)
+    g=[q.if_else(x,y) for x,y in zip(reduced,direct)]
+    summed=bits[0].bit_adder(bits,g)
+    return [sint.conv(bits[0].clear_type(cint(c==0)).if_else(x,y)) for x,y in zip(bits,summed)]
+
+def nonzero(v):
+    return sum(((v >> shift).to_regint(64) != 0) for shift in (0,64,128,192))
+
+def add(left, right):
+    x1,y1,z1 = left
+    x2,y2,z2 = right
+    t0,t1,t2 = x1*x2,y1*y2,z1*z2
+    t3 = (x1+y1)*(x2+y2)-t0-t1
+    t4 = (x1+z1)*(x2+z2)-t0-t2
+    t5 = (y1+z1)*(y2+z2)-t1-t2
+    z3 = -3*t4+B3*t2
+    x3,z3 = t1-z3,t1+z3
+    y3 = x3*z3
+    t1 = 3*t0-3*t2
+    t2 = -3*(t0+3*t2)
+    t4 = B3*t4+t2
+    return t3*x3-t5*t4,y3+t1*t4,t5*z3+t3*t1
+
+bindings = [sint.get_input_from(i,size=4).reveal() for i in range(N)]
+for row in bindings:
+    runtime_error_if(sum(nonzero(row[j]-bindings[0][j]) for j in range(4)) != 0, 'public binding mismatch')
+points = [sint.get_input_from(i,size=2) for i in range(N)]
+for x,y in points:
+    runtime_error_if((y*y-x*x*x+3*x-B3//3).reveal() != 0,'invalid private point')
+state = (points[0][0],points[0][1],sint(1))
+for i in range(1,N):
+    state = add(state,(points[i][0],points[i][1],sint(1)))
+# A preprocessed nonzero uniform field mask hides Z. Only the zero predicate
+# leaks; this is the same blinding used by MP-SPDZ secret field division.
+mask,_ = sint.get_random_inverse()
+masked_z=(mask*state[2]).reveal()
+runtime_error_if(masked_z==0,'infinite aggregate')
+affine_x=state[0]*mask*cint(1).field_div(masked_z)
+secret_bits = p256_bits(affine_x)
+
+def output_bytes(bits, party):
+    # Two 128-bit private openings instead of 32 byte-wise openings. Each limb
+    # fits in F_P exactly; packing all 256 bits would incorrectly reduce mod P.
+    for limb in reversed(range(2)):
+        value = sum(bits[128*limb+i]*(1<<i) for i in range(128)).reveal_to(party)
+        for byte in reversed(range(16)):
+            print_ln_to(party, 'SUM_SHARE=%s', (value >> (8*byte)) & 255)
+
+for party in range(1,N):
+    mask = [sint.get_random_bit() for _ in range(256)]
+    for i in range(256):
+        secret_bits[i] = secret_bits[i]+mask[i]-2*secret_bits[i]*mask[i]
+    output_bytes(mask, party)
+output_bytes(secret_bits, 0)
+print_ln('SUM_DONE=1')

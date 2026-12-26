@@ -1,0 +1,54 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/benchmark.py", line 203, in <module>
+    if __name__=='__main__':raise SystemExit(main())
+                                             ^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/benchmark.py", line 180, in main
+    try:row=trial(count,args.home,build)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/benchmark.py", line 128, in trial
+    if process.returncode:raise RuntimeError((directory/'worker.log').read_text()[-5000:])
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: {"event": "phase", "N": 3, "phase": "system_init", "seconds": 3.627953038987471}
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py", line 86, in <module>
+    if __name__=='__main__':main()
+                            ^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py", line 84, in main
+    a=p.parse_args();run_node(a.directory,a.home,a.build,a.result)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py", line 34, in run_node
+    phase('handshake_offline',client.prepare_handshake)
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py", line 26, in phase
+    with recording(recorder):fn()
+                             ^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/session.py", line 82, in prepare_handshake
+    self.mesh.agree('ephemeral-commitments',commits)
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py", line 201, in agree
+    messages = self.exchange(kind, body)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py", line 191, in exchange
+    peer, received = future.result()
+                     ^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py", line 183, in pair
+    self.send(peer, kind, body)
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py", line 160, in send
+    encoded = channel.encode(kind, body)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/protocol.py", line 107, in encode
+    validate_body(kind, body)
+  File "/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/protocol.py", line 58, in validate_body
+    raise CoordinationError("unknown agreement stage")
+tls_smpc.coordination.protocol.CoordinationError: unknown agreement stage
+

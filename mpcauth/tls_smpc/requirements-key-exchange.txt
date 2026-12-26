@@ -1,0 +1,2 @@
+# Only the MP-SPDZ P-256 compiler needs this; public interfaces are stdlib-only.
+gmpy2==2.2.1

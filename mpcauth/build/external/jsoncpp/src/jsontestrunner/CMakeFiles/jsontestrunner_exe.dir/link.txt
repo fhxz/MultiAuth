@@ -1,0 +1,1 @@
+/usr/bin/c++  -march=native -O3 -DNDEBUG -O3 CMakeFiles/jsontestrunner_exe.dir/main.cpp.o -o ../../../../bin/jsontestrunner_exe  -Wl,-rpath,/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/build/lib /usr/lib/x86_64-linux-gnu/libcrypto.so ../../../../lib/libjsoncpp.so.1.9.5 /usr/lib/x86_64-linux-gnu/libcrypto.so 

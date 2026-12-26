@@ -1,0 +1,80 @@
+{
+  "schema": "paper-tls13-benchmark/v1",
+  "environment": {
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "cpu_count": 8,
+    "network": "single-host loopback; no shaping",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024"
+  },
+  "protocol": {
+    "profile": "paper-tls13-p256-aes128gcm-sha256-v1",
+    "SMTP": true,
+    "body_bytes": 34,
+    "send_bytes": 165,
+    "reply_bytes": 40,
+    "L": 5,
+    "layout": [
+      [
+        "send",
+        8
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        33
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        30
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        6
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        47
+      ],
+      [
+        "send",
+        41
+      ],
+      [
+        "receive",
+        8
+      ]
+    ],
+    "encrypted_handshake_records": 4,
+    "dkim": false,
+    "author_transcript_identical": false,
+    "statistical_security_bits": 40
+  },
+  "warmup_count": 0,
+  "trials": [],
+  "warmups": [],
+  "failures": [
+    {
+      "N": 2,
+      "iteration": 0,
+      "warmup": false,
+      "type": "ValueError",
+      "message": "flush of closed file"
+    }
+  ],
+  "summary": []
+}

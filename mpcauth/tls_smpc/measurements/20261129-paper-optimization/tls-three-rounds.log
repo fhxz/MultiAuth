@@ -1,0 +1,21 @@
+{"event": "phase", "N": 3, "phase": "system_init", "seconds": 2.205135878000874}
+{"event": "phase", "N": 3, "phase": "handshake_offline", "seconds": 127.92254409499583}
+{"event": "phase", "N": 3, "phase": "data_offline", "seconds": 10.330893353006104}
+{"event": "phase", "N": 3, "phase": "tcp_starttls", "seconds": 0.001660294976318255}
+{"event": "phase", "N": 3, "phase": "handshake_online", "seconds": 1.2571778650162742}
+{"event": "phase", "N": 3, "phase": "data_online", "seconds": 0.5548245119862258}
+{"event": "completed", "N": 3, "iteration": 0, "warmup": false, "times": {"data_offline": 10.330893353006104, "data_online": 0.5548245119862258, "handshake_offline": 127.92254409499583, "handshake_online": 1.2571813859976828, "system_init": 2.239969030022621, "tcp_starttls": 0.001660294976318255}}
+{"event": "phase", "N": 3, "phase": "system_init", "seconds": 1.7673878989880905}
+{"event": "phase", "N": 3, "phase": "handshake_offline", "seconds": 71.02236373099731}
+{"event": "phase", "N": 3, "phase": "data_offline", "seconds": 7.813492404995486}
+{"event": "phase", "N": 3, "phase": "tcp_starttls", "seconds": 0.002260528999613598}
+{"event": "phase", "N": 3, "phase": "handshake_online", "seconds": 1.0975109940045513}
+{"event": "phase", "N": 3, "phase": "data_online", "seconds": 0.49911704202531837}
+{"event": "completed", "N": 3, "iteration": 1, "warmup": false, "times": {"data_offline": 7.813492404995486, "data_online": 0.49913421500241384, "handshake_offline": 71.02237540800706, "handshake_online": 1.0979264619818423, "system_init": 1.7706470809935126, "tcp_starttls": 0.002260528999613598}}
+{"event": "phase", "N": 3, "phase": "system_init", "seconds": 1.8123934070172254}
+{"event": "phase", "N": 3, "phase": "handshake_offline", "seconds": 69.89696997700958}
+{"event": "phase", "N": 3, "phase": "data_offline", "seconds": 8.240957456990145}
+{"event": "phase", "N": 3, "phase": "tcp_starttls", "seconds": 0.0018374710052739829}
+{"event": "phase", "N": 3, "phase": "handshake_online", "seconds": 0.9920233029988594}
+{"event": "phase", "N": 3, "phase": "data_online", "seconds": 0.5511278610210866}
+{"event": "completed", "N": 3, "iteration": 2, "warmup": false, "times": {"data_offline": 8.241123418003554, "data_online": 0.5523815590131562, "handshake_offline": 69.89709804698941, "handshake_online": 0.9920233029988594, "system_init": 1.8142381540092174, "tcp_starttls": 0.0018374710052739829}}

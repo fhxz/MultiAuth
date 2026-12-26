@@ -1,0 +1,10 @@
+{
+  "schema": "tls-smpc-node/v1",
+  "participant_id": "node-2",
+  "listen_host": "127.0.0.1",
+  "peer_ca_file": "runtime/node-2/certs/peer-ca.pem",
+  "cert_file": "runtime/node-2/certs/node-2.pem",
+  "key_file": "runtime/node-2/certs/node-2.key",
+  "gateway_ca_file": "runtime/node-2/certs/mail-ca.pem",
+  "state_dir": "runtime/node-2/state"
+}

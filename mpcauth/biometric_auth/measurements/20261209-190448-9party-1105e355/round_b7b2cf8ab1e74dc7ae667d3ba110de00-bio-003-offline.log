@@ -1,0 +1,8 @@
+BIO_ENTER machine_setup
+Using statistical security parameter 40
+No proper key material found in Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P2-9, generating from scratch (cannot read from Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P2-9)
+BIO_ENTER field_setup
+Writing to file in Player-Data//9-p-127/
+No proper key material found in Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P2-9, generating from scratch (cannot read from Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P2-9)
+BIO_ENTER field_tuples
+BIO_ENTER dabit_refill 229 229

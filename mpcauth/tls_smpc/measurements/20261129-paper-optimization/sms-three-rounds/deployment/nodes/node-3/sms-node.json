@@ -1,0 +1,1 @@
+{"client_ca_file":"client-ca.pem","deployment_file":"deployment.json","emp_transport_file":"emp-transport.json","mascot_credentials_dir":"mascot-credentials","mascot_transport_file":"mascot-transport.json","schema":"sms-auth-node/v1","store_dir":"sms-state","tls_node_file":"node.json"}

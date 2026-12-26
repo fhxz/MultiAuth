@@ -1,0 +1,11 @@
+{
+  "completed_trials": 12,
+  "startup_failures_retained": 1,
+  "phase_metrics_complete_for_all_participants": true,
+  "synthetic_payload_and_ack_verified": true,
+  "source_and_binary_hashes_unchanged_during_measurement": true,
+  "additional_tests": {
+    "command": "python3 -m unittest tls_smpc.tests.test_session.SessionContractTests -v",
+    "passed": 5
+  }
+}

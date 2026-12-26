@@ -1,0 +1,43 @@
+{
+  "nodes": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "threshold": null,
+  "mode": [
+    "all"
+  ],
+  "case": [
+    "near"
+  ],
+  "runs": 3,
+  "warmup": 2,
+  "iterations": 5,
+  "timeout": 600,
+  "network": "mpcauth",
+  "dataset": "/home/feng/Desktop/My_Project/MultiAuth/biometric_dataset",
+  "output": "results/biometric-all",
+  "csv_only": false,
+  "dataset_digest": "d1787e7c0641a4fa792e7a5b23036dff45e06e1a129b9ce93648e9782948a424",
+  "binary_sha256": {
+    "client": "5b42b74713f81900c091862f27d41c6044548af51b5356d1ea22f968adf588f7",
+    "server": "5820b105535928de4e827a0f09c0a7041feea086f49b82ccbd6642986ec5cd06"
+  },
+  "protocol": "MultiAuth IV-B/IV-C/IV-E",
+  "open_triple_sampling": "uniform-Fq",
+  "input_validation": "trusted-client",
+  "limit": 1546188227,
+  "security": 128,
+  "tls": "1.3",
+  "network_targets": {
+    "rtt_ms": 20,
+    "server_mbps": 2000,
+    "client_mbps": 100
+  }
+}

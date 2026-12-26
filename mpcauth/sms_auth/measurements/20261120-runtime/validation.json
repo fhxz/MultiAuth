@@ -1,0 +1,40 @@
+{
+  "schema": "sms-runtime-validation/v1",
+  "native_counts_built": [
+    2,
+    3,
+    4
+  ],
+  "unit_suites": {
+    "tls_smpc": {
+      "run": 164,
+      "passed": 93,
+      "skipped": 71
+    },
+    "sms_auth": {
+      "run": 40,
+      "passed": 30,
+      "skipped": 10
+    }
+  },
+  "real_mpc_integration": {
+    "run": 16,
+    "passed": 16,
+    "command": "TLS_SMPC_NATIVE_INTEGRATION=1 python3 -m unittest tls_smpc.tests.test_runtime tls_smpc.tests.test_preprocessing tls_smpc.tests.test_prepared_aead.PreparedAeadIntegrationTests tls_smpc.tests.test_batch_crypto.BatchIntegrationTests -v"
+  },
+  "integration_test_source_sha256": "6ab26be84689a7503e6c83abfae0dc0876d9a8c6379bb73a0b24f1e12ad818fc",
+  "benchmarks": {
+    "fresh": {
+      "complete": true,
+      "completed_prepared_jobs": 75,
+      "all_rounds_accepted_and_replays_rejected": true,
+      "runtime_mode_matches_every_job": true
+    },
+    "persistent": {
+      "complete": true,
+      "completed_prepared_jobs": 75,
+      "all_rounds_accepted_and_replays_rejected": true,
+      "runtime_mode_matches_every_job": true
+    }
+  }
+}

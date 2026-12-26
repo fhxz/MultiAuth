@@ -1,0 +1,14 @@
+{
+  "failures": [
+    {
+      "party_count": 5,
+      "attempted_repeat": 2,
+      "phase": "system_init",
+      "exception": "SessionAbortedError: preprocessing worker exited before ready",
+      "handshake_started": false,
+      "cause": "Undetermined; original temporary native stderr was cleaned by the harness.",
+      "handling": "Retain 10 completed trials, retry remaining trials with unchanged code and parameters.",
+      "retry_result": "Repeat 2 completed successfully with unchanged code and parameters."
+    }
+  ]
+}

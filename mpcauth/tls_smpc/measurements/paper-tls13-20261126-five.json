@@ -1,0 +1,89 @@
+{
+  "schema": "paper-tls13-benchmark/v1",
+  "environment": {
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "cpu_count": 8,
+    "network": "single-host loopback; no shaping",
+    "orchestration": "independent participant processes",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024"
+  },
+  "protocol": {
+    "profile": "paper-tls13-p256-aes128gcm-sha256-v1",
+    "SMTP": true,
+    "body_bytes": 34,
+    "send_bytes": 165,
+    "reply_bytes": 40,
+    "L": 5,
+    "layout": [
+      [
+        "send",
+        8
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        33
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        30
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        6
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        47
+      ],
+      [
+        "send",
+        41
+      ],
+      [
+        "receive",
+        8
+      ]
+    ],
+    "encrypted_handshake_records": 4,
+    "dkim": false,
+    "author_transcript_identical": false,
+    "statistical_security_bits": 40
+  },
+  "warmup_count": 0,
+  "trials": [],
+  "warmups": [],
+  "failures": [],
+  "summary": [],
+  "builds": {
+    "5": {
+      "programs_digest": "f93f414cb3233d6f98a889d24eb0f5b7b260de6c0cb8735658a2508c867c7087",
+      "spec": {
+        "N": 5,
+        "compiler": "bac98b691a8e7ceaf8b6ee5855aa5316f71880c58a140b472a9e5a5faecd12bd",
+        "runtime": [
+          "74d42405b3466bbe9b92b573d80d05606ca99104a9d5876cbe74f93289143634",
+          "935a63b44c8958321b554301c1c29531212ee61450f10e56c3ce523ee55806a4"
+        ],
+        "source": "ae2437032ba28daa8330f07cfd92d2fa94ed013373e6c037e3204c1abd5ca386"
+      },
+      "native_sha256": "5b382de1d0bf8c81a3d363d1d438cbaccfcc177e42110fb72e3e30991f5efb02",
+      "libspdz_sha256": "a9ba1a03a7c9b1df9759cbf78cd569c38d6699fbeb8844a3aeb5dc71543f1bc5"
+    }
+  }
+}

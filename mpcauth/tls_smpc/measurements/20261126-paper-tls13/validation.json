@@ -1,0 +1,41 @@
+{
+  "date": "2026-11-26",
+  "unit_tests": {
+    "total": 170,
+    "passed": 97,
+    "skipped": 73,
+    "failed": 0
+  },
+  "targeted_tests": {
+    "total": 11,
+    "passed": 11,
+    "failed": 0,
+    "real_mpc_integration": 10,
+    "native_plan": 1
+  },
+  "full_transactions": {
+    "historical_passed": [
+      2,
+      3,
+      4
+    ],
+    "current_five_party": "passed"
+  },
+  "historical_file": "../paper-tls13-20261124-validation.json",
+  "interrupted_file": "../paper-tls13-20261126-five.json",
+  "note": "Interrupted five-party run has no completed trial and is not counted as success. Exit cause was not captured.",
+  "current_file": "../paper-tls13-20261126-five-memory.json",
+  "verified": [
+    "OpenSSL TLS 1.3 AES128GCM negotiation",
+    "165-byte SMTP send and 40-byte decrypted replies",
+    "5 handshake + 11 data EMP jobs per node",
+    "zero incomplete native measurement jobs",
+    "current source and native binary hashes"
+  ],
+  "artifacts_sha256": {
+    "tls_smpc/measurements/paper-tls13-20261124-validation.json": "2508ff1fc4143d56fcc2cffb0efb1755ea02e3038657247768deea0fe5b0dd78",
+    "tls_smpc/measurements/paper-tls13-20261126-five-memory.json": "90cbeaf69cf344919b4a01eb771c20e2bfa384a48b47ab8de4f561530153cc8b",
+    "tls_smpc/measurements/20261126-paper-tls13/unit-tests.log": "124926c0510a4923b2f792ba02faa38df13de5dc101dcc36e202ec4264455a88",
+    "tls_smpc/measurements/20261126-paper-tls13/native-regression.log": "65e9652db1b80b064579af2f2066b371ac851f4742ab2ff97336a6b2236f14d4"
+  }
+}

@@ -1,0 +1,3 @@
+TLS_SMPC_METRIC {"phase":"init_transport","seconds":0.066357229000000004,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"init_threads","seconds":0.00035201500000000001,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"init_base_ot","seconds":0.021749662999999999,"sent_bytes":25994}

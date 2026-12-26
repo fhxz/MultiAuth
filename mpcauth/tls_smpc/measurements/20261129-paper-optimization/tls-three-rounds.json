@@ -1,0 +1,2026 @@
+{
+  "schema": "paper-tls13-benchmark/v1",
+  "environment": {
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "cpu_count": 8,
+    "network": "single-host loopback; no shaping",
+    "orchestration": "independent participant processes",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024"
+  },
+  "protocol": {
+    "profile": "paper-tls13-p256-aes128gcm-sha256-v1",
+    "SMTP": true,
+    "body_bytes": 34,
+    "send_bytes": 165,
+    "reply_bytes": 40,
+    "L": 5,
+    "layout": [
+      [
+        "send",
+        8
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        33
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        30
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        6
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        47
+      ],
+      [
+        "send",
+        41
+      ],
+      [
+        "receive",
+        8
+      ]
+    ],
+    "encrypted_handshake_records": 4,
+    "dkim": false,
+    "author_transcript_identical": false,
+    "statistical_security_bits": 40
+  },
+  "diagnostic": false,
+  "mascot_batch": 1024,
+  "data_prepared_before_connection": true,
+  "warmup_count": 0,
+  "trials": [
+    {
+      "N": 3,
+      "nodes": [
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 142.32171327600372,
+            "offline": 138.25993155298056,
+            "request_to_reply": 1.8228621310263406
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P0": 34,
+            "3-TT-8/Player-MAC-Keys-2-P0": 12,
+            "3-p-256/Bits-p-P0": 71193,
+            "3-p-256/Inputs-p-P0-0": 9785,
+            "3-p-256/Inputs-p-P0-1": 6553,
+            "3-p-256/Inputs-p-P0-2": 6553,
+            "3-p-256/Inverses-p-P0": 13017,
+            "3-p-256/Opens-p-P0": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P0": 79,
+            "3-p-256/Triples-p-P0": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P0-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P0-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P0-3": 36996
+          },
+          "participant_id": "node-1",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 3.763402229989879,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 6.564633229019819,
+                "prepared.emp.independent_bits.seconds": 0.08429608,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.077022939,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 7.462877573000001,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.42123492,
+                "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+                "prepared.emp.preprocess_independent.seconds": 7.6273929339999995,
+                "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+                "prepared.emp.setup.seconds": 0.0023283880000000002,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.001293587,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.07915951393079013
+              },
+              "wall_seconds": 10.330893353006104
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.15705549603444524,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.2013998739712406,
+                "prepared.emp.online.seconds": 0.273610314,
+                "prepared.emp.online.sent_bytes": 11797632
+              },
+              "wall_seconds": 0.5548245119862258
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 67.32760833497741,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 5.015952412999468,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.7819585359829944,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 21.870052185986424,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 31.918484449997777,
+                "prepared.emp.independent_bits.seconds": 0.32102118800000007,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.231965395,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 41.155443442999996,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 18.128210659,
+                "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+                "prepared.emp.preprocess_independent.seconds": 41.708814858000004,
+                "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+                "prepared.emp.setup.seconds": 0.012288883,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.00048658100000000004,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.3122510760149453
+              },
+              "wall_seconds": 127.92254409499583
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0684283,
+                "mascot.preprocess.seconds": 0.000120199,
+                "mascot.sent_bytes_reported": 623648.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.04558359200018458,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.03243741701589897,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.16310606899787672,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5968054270197172,
+                "paper.mascot.online.seconds": 0.24684223299846053,
+                "prepared.emp.online.seconds": 0.5797435770000001,
+                "prepared.emp.online.sent_bytes": 1640640
+              },
+              "wall_seconds": 1.2571778650162742
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 2.205135878000874
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.001660294976318255
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.15705549603444524,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.2013998739712406,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.08429608,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.077022939,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 7.462877573000001,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.273610314,
+              "prepared.emp.online.sent_bytes": 11797632,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.42123492,
+              "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+              "prepared.emp.preprocess_independent.seconds": 7.6273929339999995,
+              "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+              "prepared.emp.setup.seconds": 0.0023283880000000002,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.001293587,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 84.3625197,
+              "prepared.emp.transport.sent_bytes": 99248110,
+              "prepared.public_plan.seconds": 0.07915951393079013
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0684283,
+              "mascot.preprocess.seconds": 0.000120199,
+              "mascot.sent_bytes_reported": 623648.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.04558359200018458,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.03243741701589897,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.16310606899787672,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5968054270197172,
+              "paper.mascot.online.seconds": 0.24684223299846053,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.32102118800000007,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.231965395,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 41.155443442999996,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.5797435770000001,
+              "prepared.emp.online.sent_bytes": 1640640,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 18.128210659,
+              "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+              "prepared.emp.preprocess_independent.seconds": 41.708814858000004,
+              "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+              "prepared.emp.setup.seconds": 0.012288883,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.00048658100000000004,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 155.413222582,
+              "prepared.emp.transport.sent_bytes": 507748326,
+              "prepared.public_plan.seconds": 0.3122510760149453
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 142.32306502500433,
+            "offline": 138.2602883669897,
+            "request_to_reply": 1.8225244670175016
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P1": 34,
+            "3-TT-8/Player-MAC-Keys-2-P1": 12,
+            "3-p-256/Bits-p-P1": 71193,
+            "3-p-256/Inputs-p-P1-0": 6553,
+            "3-p-256/Inputs-p-P1-1": 9785,
+            "3-p-256/Inputs-p-P1-2": 6553,
+            "3-p-256/Inverses-p-P1": 13017,
+            "3-p-256/Opens-p-P1": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P1": 79,
+            "3-p-256/Triples-p-P1": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P1-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P1-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P1-3": 36996
+          },
+          "participant_id": "node-2",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 3.762434674979886,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 6.565634391998174,
+                "prepared.emp.independent_bits.seconds": 0.09734329100000001,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.07585841,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 7.349121263,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.1262448419999997,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 7.596251971,
+                "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+                "prepared.emp.setup.seconds": 0.010484081,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.009483736,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.05675064102979377
+              },
+              "wall_seconds": 10.330809770006454
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.15966173796914518,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.20094522499130107,
+                "prepared.emp.online.seconds": 0.276908081,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.5546574219770264
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 67.33938310897793,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 5.0159517060092185,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.7813417259894777,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 21.870051031000912,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 31.90727745500044,
+                "prepared.emp.independent_bits.seconds": 0.381497174,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.17878295100000002,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 41.091913611,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.650069958999996,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 41.703387907999996,
+                "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+                "prepared.emp.setup.seconds": 0.011443675999999998,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.00043293100000000006,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.2970162309939042
+              },
+              "wall_seconds": 127.92216278400156
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.068416,
+                "mascot.preprocess.seconds": 0.000131097,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.04529306400218047,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.03241254700697027,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.16422111599240452,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5958671419939492,
+                "paper.mascot.online.seconds": 0.2607276559865568,
+                "prepared.emp.online.seconds": 0.581120643,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 1.257117692992324
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 2.21168201501132
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.001589814986800775
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.15966173796914518,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.20094522499130107,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.09734329100000001,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.07585841,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 7.349121263,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.276908081,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.1262448419999997,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 7.596251971,
+              "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+              "prepared.emp.setup.seconds": 0.010484081,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.009483736,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 84.362622106,
+              "prepared.emp.transport.sent_bytes": 128187554,
+              "prepared.public_plan.seconds": 0.05675064102979377
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.068416,
+              "mascot.preprocess.seconds": 0.000131097,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.04529306400218047,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.03241254700697027,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.16422111599240452,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5958671419939492,
+              "paper.mascot.online.seconds": 0.2607276559865568,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.381497174,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.17878295100000002,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 41.091913611,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.581120643,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.650069958999996,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 41.703387907999996,
+              "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+              "prepared.emp.setup.seconds": 0.011443675999999998,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.00043293100000000006,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 155.41305835100002,
+              "prepared.emp.transport.sent_bytes": 719904573,
+              "prepared.public_plan.seconds": 0.2970162309939042
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 142.32435661001364,
+            "offline": 138.26001145900227,
+            "request_to_reply": 1.8227183230046649
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P2": 34,
+            "3-TT-8/Player-MAC-Keys-2-P2": 12,
+            "3-p-256/Bits-p-P2": 71193,
+            "3-p-256/Inputs-p-P2-0": 6553,
+            "3-p-256/Inputs-p-P2-1": 6553,
+            "3-p-256/Inputs-p-P2-2": 9785,
+            "3-p-256/Inverses-p-P2": 13017,
+            "3-p-256/Opens-p-P2": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P2": 79,
+            "3-p-256/Triples-p-P2": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P2-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P2-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P2-3": 36996
+          },
+          "participant_id": "node-3",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 3.7645612620399334,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 6.563522317970637,
+                "prepared.emp.independent_bits.seconds": 0.09668602300000001,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.073788896,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 7.241421157,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 1.9781614529999998,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 7.560778944,
+                "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+                "prepared.emp.setup.seconds": 0.009668625,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.008632653,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.07015669395332225
+              },
+              "wall_seconds": 10.330685149005149
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.15764146103174426,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.1991964050102979,
+                "prepared.emp.online.seconds": 0.271375929,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.5544958629761823
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 67.33903817998362,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 5.045217175997095,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.7519537519838195,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 21.869581732986262,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 31.908132262004074,
+                "prepared.emp.independent_bits.seconds": 0.36826349199999997,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.182499904,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 41.112354177,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.717795314999996,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 41.714698911,
+                "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+                "prepared.emp.setup.seconds": 0.012503519,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000512496,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.3002333919866942
+              },
+              "wall_seconds": 127.9219575659954
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0679378,
+                "mascot.preprocess.seconds": 0.000135336,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.045975902990903705,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.0323235779942479,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.1618422520114109,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5945277040009387,
+                "paper.mascot.online.seconds": 0.26030072499997914,
+                "prepared.emp.online.seconds": 0.5814351170000001,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 1.2571813859976828
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 2.239969030022621
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.0015623339859303087
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.15764146103174426,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.1991964050102979,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.09668602300000001,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.073788896,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 7.241421157,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.271375929,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 1.9781614529999998,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 7.560778944,
+              "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+              "prepared.emp.setup.seconds": 0.009668625,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.008632653,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 84.36294161000001,
+              "prepared.emp.transport.sent_bytes": 127589654,
+              "prepared.public_plan.seconds": 0.07015669395332225
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0679378,
+              "mascot.preprocess.seconds": 0.000135336,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.045975902990903705,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.0323235779942479,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.1618422520114109,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5945277040009387,
+              "paper.mascot.online.seconds": 0.26030072499997914,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.36826349199999997,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.182499904,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 41.112354177,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.5814351170000001,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.717795314999996,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 41.714698911,
+              "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+              "prepared.emp.setup.seconds": 0.012503519,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000512496,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 155.41342927300002,
+              "prepared.emp.transport.sent_bytes": 716415380,
+              "prepared.public_plan.seconds": 0.3002333919866942
+            }
+          }
+        }
+      ],
+      "peer": {
+        "verified": true,
+        "send_bytes": 165,
+        "body_bytes": 34,
+        "reply_bytes": 40,
+        "version": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256"
+      },
+      "reply_verified": true,
+      "wall_seconds": {
+        "data_offline": 10.330893353006104,
+        "data_online": 0.5548245119862258,
+        "handshake_offline": 127.92254409499583,
+        "handshake_online": 1.2571813859976828,
+        "system_init": 2.239969030022621,
+        "tcp_starttls": 0.001660294976318255
+      },
+      "elapsed_seconds": {
+        "init_to_reply": 142.32435661001364,
+        "offline": 138.2602883669897,
+        "request_to_reply": 1.8228621310263406
+      },
+      "iteration": 0,
+      "binary_sha256": "6c39948209d950f693b1e41a4e31f5196bc4b5afbdafda10a522b87478418c99"
+    },
+    {
+      "N": 3,
+      "nodes": [
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 82.21787435200531,
+            "offline": 78.84209918498527,
+            "request_to_reply": 1.6068059210083447
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P0": 34,
+            "3-TT-8/Player-MAC-Keys-2-P0": 12,
+            "3-p-256/Bits-p-P0": 71193,
+            "3-p-256/Inputs-p-P0-0": 9785,
+            "3-p-256/Inputs-p-P0-1": 6553,
+            "3-p-256/Inputs-p-P0-2": 6553,
+            "3-p-256/Inverses-p-P0": 13017,
+            "3-p-256/Opens-p-P0": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P0": 79,
+            "3-p-256/Triples-p-P0": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P0-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P0-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P0-3": 36996
+          },
+          "participant_id": "node-1",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.7953091159870382,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.015673357032938,
+                "prepared.emp.independent_bits.seconds": 0.076185769,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.07284011,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.220591399,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.293834638,
+                "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+                "prepared.emp.preprocess_independent.seconds": 5.373041299,
+                "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+                "prepared.emp.setup.seconds": 0.001951775,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000864006,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.048288192017935216
+              },
+              "wall_seconds": 7.813492404995486
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.16137459900346585,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.18521614497876726,
+                "prepared.emp.online.seconds": 0.27032188199999996,
+                "prepared.emp.online.sent_bytes": 11797632
+              },
+              "wall_seconds": 0.49911704202531837
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 16.922238828992704,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.986131443991326,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.5561854469997343,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 18.74332407399197,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 28.80456972401589,
+                "prepared.emp.independent_bits.seconds": 0.5478214509999999,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.15017791800000002,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 35.070682911000006,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.643796195,
+                "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+                "prepared.emp.preprocess_independent.seconds": 35.769007398,
+                "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+                "prepared.emp.setup.seconds": 0.015112175,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000497901,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.2973984669370111
+              },
+              "wall_seconds": 71.02236373099731
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0323665,
+                "mascot.preprocess.seconds": 8.8584e-05,
+                "mascot.sent_bytes_reported": 623648.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.048521569988224655,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.02935579002951272,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.16814298700774089,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5284659850003663,
+                "paper.mascot.online.seconds": 0.1265203979855869,
+                "prepared.emp.online.seconds": 0.514585395,
+                "prepared.emp.online.sent_bytes": 1640640
+              },
+              "wall_seconds": 1.0975109940045513
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.7673878989880905
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.002260528999613598
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.16137459900346585,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.18521614497876726,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.076185769,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.07284011,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.220591399,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.27032188199999996,
+              "prepared.emp.online.sent_bytes": 11797632,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.293834638,
+              "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+              "prepared.emp.preprocess_independent.seconds": 5.373041299,
+              "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+              "prepared.emp.setup.seconds": 0.001951775,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000864006,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 63.238390255999995,
+              "prepared.emp.transport.sent_bytes": 99248110,
+              "prepared.public_plan.seconds": 0.048288192017935216
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0323665,
+              "mascot.preprocess.seconds": 8.8584e-05,
+              "mascot.sent_bytes_reported": 623648.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.048521569988224655,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.02935579002951272,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.16814298700774089,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5284659850003663,
+              "paper.mascot.online.seconds": 0.1265203979855869,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.5478214509999999,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.15017791800000002,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 35.070682911000006,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.514585395,
+              "prepared.emp.online.sent_bytes": 1640640,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.643796195,
+              "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+              "prepared.emp.preprocess_independent.seconds": 35.769007398,
+              "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+              "prepared.emp.setup.seconds": 0.015112175,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000497901,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 131.67459637500002,
+              "prepared.emp.transport.sent_bytes": 507748326,
+              "prepared.public_plan.seconds": 0.2973984669370111
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 82.22133036097512,
+            "offline": 78.84206117800204,
+            "request_to_reply": 1.6069801990233827
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P1": 34,
+            "3-TT-8/Player-MAC-Keys-2-P1": 12,
+            "3-p-256/Bits-p-P1": 71193,
+            "3-p-256/Inputs-p-P1-0": 6553,
+            "3-p-256/Inputs-p-P1-1": 9785,
+            "3-p-256/Inputs-p-P1-2": 6553,
+            "3-p-256/Inverses-p-P1": 13017,
+            "3-p-256/Opens-p-P1": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P1": 80,
+            "3-p-256/Triples-p-P1": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P1-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P1-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P1-3": 36996
+          },
+          "participant_id": "node-2",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.7958355140290223,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.014881816023262,
+                "prepared.emp.independent_bits.seconds": 0.082075242,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.071785274,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.2099927049999994,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.219038114,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 5.374101229999999,
+                "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+                "prepared.emp.setup.seconds": 0.0017839990000000003,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.0007403030000000001,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.04779610299738124
+              },
+              "wall_seconds": 7.813488019979559
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.14814584600389935,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.18659453006694093,
+                "prepared.emp.online.seconds": 0.270179301,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.49913421500241384
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103130,
+                "paper.mascot.offline.seconds": 16.944339950016,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.986138782987837,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.556167064991314,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 18.743069456977537,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 28.78251708301832,
+                "prepared.emp.independent_bits.seconds": 0.330305305,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.33237366100000004,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 35.059035671,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 10.983552754,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 35.773483488000004,
+                "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+                "prepared.emp.setup.seconds": 0.013780348999999999,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000502244,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.2919315440231003
+              },
+              "wall_seconds": 71.02237123300438
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0324448,
+                "mascot.preprocess.seconds": 0.000167488,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.047605672996724024,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.02956255999743007,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.1688018309941981,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5278687379905023,
+                "paper.mascot.online.seconds": 0.12706427299417555,
+                "prepared.emp.online.seconds": 0.514225246,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 1.0979264619818423
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.7706470809935126
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.0021538870059885085
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.14814584600389935,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.18659453006694093,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.082075242,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.071785274,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.2099927049999994,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.270179301,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.219038114,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 5.374101229999999,
+              "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+              "prepared.emp.setup.seconds": 0.0017839990000000003,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.0007403030000000001,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 63.238349646,
+              "prepared.emp.transport.sent_bytes": 128187554,
+              "prepared.public_plan.seconds": 0.04779610299738124
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0324448,
+              "mascot.preprocess.seconds": 0.000167488,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.047605672996724024,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.02956255999743007,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.1688018309941981,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5278687379905023,
+              "paper.mascot.online.seconds": 0.12706427299417555,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.330305305,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.33237366100000004,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 35.059035671,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.514225246,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 10.983552754,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 35.773483488000004,
+              "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+              "prepared.emp.setup.seconds": 0.013780348999999999,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000502244,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 131.67438956799998,
+              "prepared.emp.transport.sent_bytes": 719904573,
+              "prepared.public_plan.seconds": 0.2919315440231003
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 82.22036731700064,
+            "offline": 78.84234402299626,
+            "request_to_reply": 1.6068032449984457
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P2": 34,
+            "3-TT-8/Player-MAC-Keys-2-P2": 12,
+            "3-p-256/Bits-p-P2": 71193,
+            "3-p-256/Inputs-p-P2-0": 6553,
+            "3-p-256/Inputs-p-P2-1": 6553,
+            "3-p-256/Inputs-p-P2-2": 9785,
+            "3-p-256/Inverses-p-P2": 13017,
+            "3-p-256/Opens-p-P2": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P2": 79,
+            "3-p-256/Triples-p-P2": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P2-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P2-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P2-3": 36996
+          },
+          "participant_id": "node-3",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.795695248991251,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.014905815944076,
+                "prepared.emp.independent_bits.seconds": 0.082885782,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.06718634600000001,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.212562728999999,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.019388637,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 5.373316395,
+                "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+                "prepared.emp.setup.seconds": 0.0017759339999999996,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000800315,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.048674905963707715
+              },
+              "wall_seconds": 7.81349103001412
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.1488506799505558,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.1860449049854651,
+                "prepared.emp.online.seconds": 0.26723035700000003,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.4990988059726078
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 16.94630412000697,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.986132666992489,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.5562745799834374,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 18.743247751001036,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 28.781022187002236,
+                "prepared.emp.independent_bits.seconds": 0.328995586,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.394201913,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 35.000188765,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.126779258,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 35.775211666,
+                "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+                "prepared.emp.setup.seconds": 0.014381549999999998,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.00058524,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.29224590497324243
+              },
+              "wall_seconds": 71.02237540800706
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0323902,
+                "mascot.preprocess.seconds": 9.662e-05,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.047702458017738536,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.029074644000502303,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.16671691997908056,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.5207380700157955,
+                "paper.mascot.online.seconds": 0.12684418400749564,
+                "prepared.emp.online.seconds": 0.513909431,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 1.0975187239819206
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.7660643300041556
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.00210390001302585
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.1488506799505558,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.1860449049854651,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.082885782,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.06718634600000001,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.212562728999999,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.26723035700000003,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.019388637,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 5.373316395,
+              "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+              "prepared.emp.setup.seconds": 0.0017759339999999996,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000800315,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 63.23897565600001,
+              "prepared.emp.transport.sent_bytes": 127589654,
+              "prepared.public_plan.seconds": 0.048674905963707715
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0323902,
+              "mascot.preprocess.seconds": 9.662e-05,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.047702458017738536,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.029074644000502303,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.16671691997908056,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.5207380700157955,
+              "paper.mascot.online.seconds": 0.12684418400749564,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.328995586,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.394201913,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 35.000188765,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.513909431,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.126779258,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 35.775211666,
+              "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+              "prepared.emp.setup.seconds": 0.014381549999999998,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.00058524,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 131.674872569,
+              "prepared.emp.transport.sent_bytes": 716415380,
+              "prepared.public_plan.seconds": 0.29224590497324243
+            }
+          }
+        }
+      ],
+      "peer": {
+        "verified": true,
+        "send_bytes": 165,
+        "body_bytes": 34,
+        "reply_bytes": 40,
+        "version": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256"
+      },
+      "reply_verified": true,
+      "wall_seconds": {
+        "data_offline": 7.813492404995486,
+        "data_online": 0.49913421500241384,
+        "handshake_offline": 71.02237540800706,
+        "handshake_online": 1.0979264619818423,
+        "system_init": 1.7706470809935126,
+        "tcp_starttls": 0.002260528999613598
+      },
+      "elapsed_seconds": {
+        "init_to_reply": 82.22133036097512,
+        "offline": 78.84234402299626,
+        "request_to_reply": 1.6069801990233827
+      },
+      "iteration": 1,
+      "binary_sha256": "6c39948209d950f693b1e41a4e31f5196bc4b5afbdafda10a522b87478418c99"
+    },
+    {
+      "N": 3,
+      "nodes": [
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 81.52079559199046,
+            "offline": 78.14376550001907,
+            "request_to_reply": 1.5624101579887792
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P0": 34,
+            "3-TT-8/Player-MAC-Keys-2-P0": 12,
+            "3-p-256/Bits-p-P0": 71193,
+            "3-p-256/Inputs-p-P0-0": 9785,
+            "3-p-256/Inputs-p-P0-1": 6553,
+            "3-p-256/Inputs-p-P0-2": 6553,
+            "3-p-256/Inverses-p-P0": 13017,
+            "3-p-256/Opens-p-P0": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P0": 79,
+            "3-p-256/Triples-p-P0": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P0-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P0-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P0-3": 36996
+          },
+          "participant_id": "node-1",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.790243481984362,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.448352132982109,
+                "prepared.emp.independent_bits.seconds": 0.08614423,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.047579064,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.578665974000001,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.3949933380000004,
+                "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+                "prepared.emp.preprocess_independent.seconds": 5.715528396,
+                "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+                "prepared.emp.setup.seconds": 0.0024757900000000003,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000902682,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.05287323993979953
+              },
+              "wall_seconds": 8.240957456990145
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.15410606600926258,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.19212304402026348,
+                "prepared.emp.online.seconds": 0.266646166,
+                "prepared.emp.online.sent_bytes": 11797632
+              },
+              "wall_seconds": 0.5511278610210866
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 16.77239964698674,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.957109098992078,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.679783251020126,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 16.98577237399877,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 29.49299543601228,
+                "prepared.emp.independent_bits.seconds": 0.33912285899999994,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.167389972,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 33.762702391,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 18.171012132,
+                "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+                "prepared.emp.preprocess_independent.seconds": 34.269555355,
+                "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+                "prepared.emp.setup.seconds": 0.009704266000000001,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.00047919900000000003,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.30447368501336314
+              },
+              "wall_seconds": 69.89696997700958
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0365008,
+                "mascot.preprocess.seconds": 0.00021942,
+                "mascot.sent_bytes_reported": 623648.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.048142637009732425,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.028867098008049652,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.1840186400222592,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.42465132498182356,
+                "paper.mascot.online.seconds": 0.1088316380046308,
+                "prepared.emp.online.seconds": 0.431304716,
+                "prepared.emp.online.sent_bytes": 1640640
+              },
+              "wall_seconds": 0.9920233029988594
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.8123934070172254
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.0018374710052739829
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.15410606600926258,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.19212304402026348,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.08614423,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.047579064,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.578665974000001,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.266646166,
+              "prepared.emp.online.sent_bytes": 11797632,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.3949933380000004,
+              "prepared.emp.preprocess_dependent.sent_bytes": 597900,
+              "prepared.emp.preprocess_independent.seconds": 5.715528396,
+              "prepared.emp.preprocess_independent.sent_bytes": 86848354,
+              "prepared.emp.setup.seconds": 0.0024757900000000003,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000902682,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 65.963233062,
+              "prepared.emp.transport.sent_bytes": 99248110,
+              "prepared.public_plan.seconds": 0.05287323993979953
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0365008,
+              "mascot.preprocess.seconds": 0.00021942,
+              "mascot.sent_bytes_reported": 623648.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.048142637009732425,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.028867098008049652,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.1840186400222592,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.42465132498182356,
+              "paper.mascot.online.seconds": 0.1088316380046308,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.33912285899999994,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.167389972,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 33.762702391,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.431304716,
+              "prepared.emp.online.sent_bytes": 1640640,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 18.171012132,
+              "prepared.emp.preprocess_dependent.sent_bytes": 4494816,
+              "prepared.emp.preprocess_independent.seconds": 34.269555355,
+              "prepared.emp.preprocess_independent.sent_bytes": 501610950,
+              "prepared.emp.setup.seconds": 0.009704266000000001,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.00047919900000000003,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 130.81281342500003,
+              "prepared.emp.transport.sent_bytes": 507748326,
+              "prepared.public_plan.seconds": 0.30447368501336314
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 81.52223669897649,
+            "offline": 78.14376778900623,
+            "request_to_reply": 1.5629030240233988
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P1": 34,
+            "3-TT-8/Player-MAC-Keys-2-P1": 12,
+            "3-p-256/Bits-p-P1": 71193,
+            "3-p-256/Inputs-p-P1-0": 6553,
+            "3-p-256/Inputs-p-P1-1": 9785,
+            "3-p-256/Inputs-p-P1-2": 6553,
+            "3-p-256/Inverses-p-P1": 13017,
+            "3-p-256/Opens-p-P1": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P1": 79,
+            "3-p-256/Triples-p-P1": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P1-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P1-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P1-3": 36996
+          },
+          "participant_id": "node-2",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.791042393015232,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.447642328013899,
+                "prepared.emp.independent_bits.seconds": 0.08179642100000001,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.061380634999999996,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.572587602,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.144149793,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 5.726523761999999,
+                "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+                "prepared.emp.setup.seconds": 0.002164867,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.0009830589999999999,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.04905738602974452
+              },
+              "wall_seconds": 8.24096774199279
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.14364517299691215,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.19392748197424226,
+                "prepared.emp.online.seconds": 0.26770065899999995,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.5521209759754129
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 16.78315504200873,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.9570281579799484,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.6798609149991535,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 16.986152627010597,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 29.48152236500755,
+                "prepared.emp.independent_bits.seconds": 0.31209128199999997,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.190945293,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 33.717652597000004,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.717185620000002,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 34.271027694000004,
+                "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+                "prepared.emp.setup.seconds": 0.010500289000000001,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.0005577539999999999,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.2949898960068822
+              },
+              "wall_seconds": 69.89709804698941
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0366427,
+                "mascot.preprocess.seconds": 0.000138369,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.048092721990542486,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.028789141040761024,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.1845762949960772,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.4230349149729591,
+                "paper.mascot.online.seconds": 0.10884344700025395,
+                "prepared.emp.online.seconds": 0.38084770500000004,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 0.9919393589952961
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.8142381540092174
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.00180284702219069
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.14364517299691215,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.19392748197424226,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.08179642100000001,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.061380634999999996,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.572587602,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.26770065899999995,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.144149793,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 5.726523761999999,
+              "prepared.emp.preprocess_independent.sent_bytes": 86250454,
+              "prepared.emp.setup.seconds": 0.002164867,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.0009830589999999999,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 65.965192391,
+              "prepared.emp.transport.sent_bytes": 128187554,
+              "prepared.public_plan.seconds": 0.04905738602974452
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0366427,
+              "mascot.preprocess.seconds": 0.000138369,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.048092721990542486,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.028789141040761024,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.1845762949960772,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.4230349149729591,
+              "paper.mascot.online.seconds": 0.10884344700025395,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.31209128199999997,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.190945293,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 33.717652597000004,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.38084770500000004,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.717185620000002,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 34.271027694000004,
+              "prepared.emp.preprocess_independent.sent_bytes": 498121757,
+              "prepared.emp.setup.seconds": 0.010500289000000001,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.0005577539999999999,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 130.812829706,
+              "prepared.emp.transport.sent_bytes": 719904573,
+              "prepared.public_plan.seconds": 0.2949898960068822
+            }
+          }
+        },
+        {
+          "elapsed_seconds": {
+            "init_to_reply": 81.50591714697657,
+            "offline": 78.14369635298499,
+            "request_to_reply": 1.5664054029912222
+          },
+          "mascot_material_files": {
+            "3-2-128/Player-MAC-Keys-2-P2": 34,
+            "3-TT-8/Player-MAC-Keys-2-P2": 12,
+            "3-p-256/Bits-p-P2": 71193,
+            "3-p-256/Inputs-p-P2-0": 6553,
+            "3-p-256/Inputs-p-P2-1": 6553,
+            "3-p-256/Inputs-p-P2-2": 9785,
+            "3-p-256/Inverses-p-P2": 13017,
+            "3-p-256/Opens-p-P2": 89,
+            "3-p-256/Params-Data": 81,
+            "3-p-256/Player-MAC-Keys-p-P2": 79,
+            "3-p-256/Triples-p-P2": 930905,
+            "Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P2-3": 18532,
+            "Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P2-3": 9300,
+            "Mascot-Secrets-p-256-f3ab06bfd1fa1ebf6e287aaa8193c3290265a15a-P2-3": 36996
+          },
+          "participant_id": "node-3",
+          "phases": {
+            "data_offline": {
+              "metrics": {
+                "paper.prepare.paper_aes_open.calls": 5,
+                "paper.prepare.paper_aes_open.seconds": 2.7911749219929334,
+                "paper.prepare.paper_aes_seal.calls": 6,
+                "paper.prepare.paper_aes_seal.seconds": 5.447532003017841,
+                "prepared.emp.independent_bits.seconds": 0.084395553,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.04642057399999999,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 5.574950489000001,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 2.241087867,
+                "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+                "prepared.emp.preprocess_independent.seconds": 5.716748848000001,
+                "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+                "prepared.emp.setup.seconds": 0.0020049499999999997,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000853187,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.04926277798949741
+              },
+              "wall_seconds": 8.241123418003554
+            },
+            "data_online": {
+              "metrics": {
+                "paper.consume.paper_aes_open.calls": 5,
+                "paper.consume.paper_aes_open.seconds": 0.14311350099160336,
+                "paper.consume.paper_aes_seal.calls": 6,
+                "paper.consume.paper_aes_seal.seconds": 0.1918944449571427,
+                "prepared.emp.online.seconds": 0.264301527,
+                "prepared.emp.online.sent_bytes": 12635776
+              },
+              "wall_seconds": 0.5523815590131562
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.batch_size": 1024,
+                "paper.mascot.material_bytes": 1103129,
+                "paper.mascot.offline.seconds": 16.78170338200289,
+                "paper.prepare.hmac_sha256.calls": 1,
+                "paper.prepare.hmac_sha256.seconds": 4.9567138939746656,
+                "paper.prepare.paper_aes_precompute.calls": 2,
+                "paper.prepare.paper_aes_precompute.seconds": 1.6802104999951553,
+                "paper.prepare.paper_tls13_application.calls": 1,
+                "paper.prepare.paper_tls13_application.seconds": 16.98458188600489,
+                "paper.prepare.paper_tls13_handshake.calls": 1,
+                "paper.prepare.paper_tls13_handshake.seconds": 29.484357024979545,
+                "prepared.emp.independent_bits.seconds": 0.34834898599999997,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.153277347,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 33.71819356099999,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.preprocess_dependent.seconds": 17.362843540999997,
+                "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+                "prepared.emp.preprocess_independent.seconds": 34.268366914999994,
+                "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+                "prepared.emp.setup.seconds": 0.010782437000000002,
+                "prepared.emp.setup.sent_bytes": 0,
+                "prepared.emp.setup_buffers.seconds": 0.000842027,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.public_plan.seconds": 0.29844803601736203
+              },
+              "wall_seconds": 69.89696617398295
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0363961,
+                "mascot.preprocess.seconds": 0.000266202,
+                "mascot.sent_bytes_reported": 313280.0,
+                "paper.consume.hmac_sha256.calls": 1,
+                "paper.consume.hmac_sha256.seconds": 0.047143670002697036,
+                "paper.consume.paper_aes_precompute.calls": 2,
+                "paper.consume.paper_aes_precompute.seconds": 0.02904597599990666,
+                "paper.consume.paper_tls13_application.calls": 1,
+                "paper.consume.paper_tls13_application.seconds": 0.18290844999137335,
+                "paper.consume.paper_tls13_handshake.calls": 1,
+                "paper.consume.paper_tls13_handshake.seconds": 0.41915753300418146,
+                "paper.mascot.online.seconds": 0.10871403000783175,
+                "prepared.emp.online.seconds": 0.40010538199999995,
+                "prepared.emp.online.sent_bytes": 1534912
+              },
+              "wall_seconds": 0.9916699989989866
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 1.7936051379947457
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.0017392989830113947
+            }
+          },
+          "raw_consume_metrics": {
+            "data": {
+              "paper.consume.paper_aes_open.calls": 5,
+              "paper.consume.paper_aes_open.seconds": 0.14311350099160336,
+              "paper.consume.paper_aes_seal.calls": 6,
+              "paper.consume.paper_aes_seal.seconds": 0.1918944449571427,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.084395553,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.04642057399999999,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 5.574950489000001,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 11,
+              "prepared.emp.online.seconds": 0.264301527,
+              "prepared.emp.online.sent_bytes": 12635776,
+              "prepared.emp.phase_barrier_jobs": 11,
+              "prepared.emp.preprocess_dependent.seconds": 2.241087867,
+              "prepared.emp.preprocess_dependent.sent_bytes": 29297100,
+              "prepared.emp.preprocess_independent.seconds": 5.716748848000001,
+              "prepared.emp.preprocess_independent.sent_bytes": 85652554,
+              "prepared.emp.setup.seconds": 0.0020049499999999997,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000853187,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 65.96342927300002,
+              "prepared.emp.transport.sent_bytes": 127589654,
+              "prepared.public_plan.seconds": 0.04926277798949741
+            },
+            "handshake": {
+              "mascot.incomplete_jobs": 0,
+              "mascot.measured_jobs": 1,
+              "mascot.online.seconds": 0.0363961,
+              "mascot.preprocess.seconds": 0.000266202,
+              "mascot.sent_bytes_reported": 313280.0,
+              "paper.consume.hmac_sha256.calls": 1,
+              "paper.consume.hmac_sha256.seconds": 0.047143670002697036,
+              "paper.consume.paper_aes_precompute.calls": 2,
+              "paper.consume.paper_aes_precompute.seconds": 0.02904597599990666,
+              "paper.consume.paper_tls13_application.calls": 1,
+              "paper.consume.paper_tls13_application.seconds": 0.18290844999137335,
+              "paper.consume.paper_tls13_handshake.calls": 1,
+              "paper.consume.paper_tls13_handshake.seconds": 0.41915753300418146,
+              "paper.mascot.online.seconds": 0.10871403000783175,
+              "prepared.emp.incomplete_jobs": 0,
+              "prepared.emp.independent_bits.seconds": 0.34834898599999997,
+              "prepared.emp.independent_bits.sent_bytes": 0,
+              "prepared.emp.independent_check.seconds": 0.153277347,
+              "prepared.emp.independent_check.sent_bytes": 0,
+              "prepared.emp.independent_triples.seconds": 33.71819356099999,
+              "prepared.emp.independent_triples.sent_bytes": 0,
+              "prepared.emp.measured_jobs": 5,
+              "prepared.emp.online.seconds": 0.40010538199999995,
+              "prepared.emp.online.sent_bytes": 1534912,
+              "prepared.emp.phase_barrier_jobs": 5,
+              "prepared.emp.preprocess_dependent.seconds": 17.362843540999997,
+              "prepared.emp.preprocess_dependent.sent_bytes": 220245984,
+              "prepared.emp.preprocess_independent.seconds": 34.268366914999994,
+              "prepared.emp.preprocess_independent.sent_bytes": 494632564,
+              "prepared.emp.setup.seconds": 0.010782437000000002,
+              "prepared.emp.setup.sent_bytes": 0,
+              "prepared.emp.setup_buffers.seconds": 0.000842027,
+              "prepared.emp.setup_buffers.sent_bytes": 0,
+              "prepared.emp.setup_ot.seconds": 0.0,
+              "prepared.emp.setup_ot.sent_bytes": 0,
+              "prepared.emp.transport.seconds": 130.813174761,
+              "prepared.emp.transport.sent_bytes": 716415380,
+              "prepared.public_plan.seconds": 0.29844803601736203
+            }
+          }
+        }
+      ],
+      "peer": {
+        "verified": true,
+        "send_bytes": 165,
+        "body_bytes": 34,
+        "reply_bytes": 40,
+        "version": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256"
+      },
+      "reply_verified": true,
+      "wall_seconds": {
+        "data_offline": 8.241123418003554,
+        "data_online": 0.5523815590131562,
+        "handshake_offline": 69.89709804698941,
+        "handshake_online": 0.9920233029988594,
+        "system_init": 1.8142381540092174,
+        "tcp_starttls": 0.0018374710052739829
+      },
+      "elapsed_seconds": {
+        "init_to_reply": 81.52223669897649,
+        "offline": 78.14376778900623,
+        "request_to_reply": 1.5664054029912222
+      },
+      "iteration": 2,
+      "binary_sha256": "6c39948209d950f693b1e41a4e31f5196bc4b5afbdafda10a522b87478418c99"
+    }
+  ],
+  "warmups": [],
+  "failures": [],
+  "summary": [
+    {
+      "N": 3,
+      "samples": 3,
+      "phases": {
+        "data_offline": {
+          "mean": 8.795169725335048,
+          "stdev": 1.3470532158240587
+        },
+        "data_online": {
+          "mean": 0.5354467620005986,
+          "stdev": 0.03147130132245395
+        },
+        "handshake_offline": {
+          "mean": 89.61400584999744,
+          "stdev": 33.18093788813365
+        },
+        "handshake_online": {
+          "mean": 1.1157103836594615,
+          "stdev": 0.13347060780403863
+        },
+        "system_init": {
+          "mean": 1.9416180883417837,
+          "stdev": 0.2592971436654229
+        },
+        "tcp_starttls": {
+          "mean": 0.0019194316604019452,
+          "stdev": 0.0003083964695356971
+        }
+      },
+      "elapsed": {
+        "init_to_reply": {
+          "mean": 102.02264122332174,
+          "stdev": 34.90405965384972
+        },
+        "offline": {
+          "mean": 98.41546672633073,
+          "stdev": 34.508395512840316
+        },
+        "request_to_reply": {
+          "mean": 1.6654159110136486,
+          "stdev": 0.13785341006111038
+        }
+      }
+    }
+  ],
+  "builds": {
+    "3": {
+      "compiler_report": "WARNING: --prime/-P activates code that usually isn't the most efficient variant. Consider using --field/-F and set the prime only during the actual computation.\nThe chosen prime is particularly inefficient. Consider using a prime that is closer to a power of two, for example, 115792089237316195423570985008687907853269984665640564039457584007913126920193.\nDefault bit length for compilation: 254\nDefault security parameter for compilation: 40\nCompiling file p256_sum.mpc\nWriting to Programs/Schedules/p256_sum-3.sch\nWriting to Programs/Bytecode/p256_sum-3-0.bc\nHash: 8889620af64eff8346faa170bf9cfeb51f58a20f75ea1fd55648f1ec19ee6b80\nProgram requires at most:\n           8 integer inputs from player 0\n           8 integer inputs from player 1\n           8 integer inputs from player 2\n          25 integer opens\n           1 integer inverses\n        1024 integer bits\n        4837 integer triples\n        4837 integer simple multiplications\n          53 virtual machine rounds\n",
+      "programs_digest": "07d5728f2cdd2f69e0e02b7d970b03ee4d903afadc44ca5cdc66670657a867b7",
+      "spec": {
+        "N": 3,
+        "compiler": "bac98b691a8e7ceaf8b6ee5855aa5316f71880c58a140b472a9e5a5faecd12bd",
+        "runtime": [
+          "74d42405b3466bbe9b92b573d80d05606ca99104a9d5876cbe74f93289143634",
+          "935a63b44c8958321b554301c1c29531212ee61450f10e56c3ce523ee55806a4"
+        ],
+        "source": "aa07d868e1f27779dccdca4979a6363298c43b16c6a2a443df0d31bc65c5223e"
+      },
+      "native_sha256": "6c39948209d950f693b1e41a4e31f5196bc4b5afbdafda10a522b87478418c99",
+      "libspdz_sha256": "a9ba1a03a7c9b1df9759cbf78cd569c38d6699fbeb8844a3aeb5dc71543f1bc5"
+    }
+  },
+  "source_sha256": {
+    "emp-agmpc/emp-agmpc/mpc.h": "ce86c1d9df0bbdf7e690203ae7dbd68509c484773ec3aabdb7fc865044773660",
+    "tls_smpc/coordination/transport.py": "9d9deac1301e0d92f8a6b44371555be2a34e15b2b085bfcddbc6b960a040fff5",
+    "tls_smpc/native/crypto/aes128.cpp": "9480fd14c9b3fe918ef4fae54df741bfa00a66a873f5293ecb9047aa758cced2",
+    "tls_smpc/native/crypto/aes128.h": "4b271bc931c2724c4b013d68d3419f13a908a4128c8673f1c702e5d3ad65e9b6",
+    "tls_smpc/native/crypto/aes_sbox.h": "afcc09464b711e47afe5408e7f7a7dca465f473d6374b264929270466f809aea",
+    "tls_smpc/native/crypto/boolean.h": "aed22c30c76df29f8f3496e529d65a9e173d400975bb06d52fc3eab850579d74",
+    "tls_smpc/native/crypto/circuit.cpp": "e755b6136a047e89c495beff647572774a1b980ecbf2e74941697b5870a8cfb7",
+    "tls_smpc/native/crypto/circuit.h": "6c98c0b21f953c99682e627839711f5c00f8b334daebaf192e08a313b1be5c41",
+    "tls_smpc/native/crypto/gcm.cpp": "0a865f57156600ba9e932bd864966ee7deedec268b4bd0e4981c4238298417a6",
+    "tls_smpc/native/crypto/gcm.h": "e086bf0a50d6193e684f0e4315193b75f161504d239e020925c1fb3ad5918910",
+    "tls_smpc/native/crypto/key_exchange/p256_sum.mpc": "aa07d868e1f27779dccdca4979a6363298c43b16c6a2a443df0d31bc65c5223e",
+    "tls_smpc/native/crypto/paper_aes.h": "3cf847697d520d1dcc88d6a459ceede84eb2661f3d5ee752cf064e066bf25103",
+    "tls_smpc/native/metrics.h": "760b879ffef3f97663b1a5cb5aa292a5846503d35297db36c28db9f65bbb8840",
+    "tls_smpc/native/smoke_test.cpp": "3b88cccac1739b4618c4e618da4c2ed01f6873600481a0ccbba8d668cbfc873e",
+    "tls_smpc/native_backend.py": "be1fa13b5c34e855f691daa586289bc9f571af365f7f2dfbe680de0b89acfeae",
+    "tls_smpc/paper/__init__.py": "819d91a0d00961abf1773e22f53ed01baaa86a1c08fe149e0df2f310595ab7e6",
+    "tls_smpc/paper/benchmark.py": "0889bbef5d000847ffc22fcdf3adc7531c68f542e69b438f4ceab358bd8f7f34",
+    "tls_smpc/paper/ec.py": "c25f1cb720027b1e80cf16c2c78a45515fe3d05c5e2fb3e515a0aac3798b99fc",
+    "tls_smpc/paper/ecdhe.py": "909e1920366d2a43cbe278adca66505bc187beb19c2561831a906c229c5eb568",
+    "tls_smpc/paper/node.py": "3c3039162fa6452455188f5315364ab39a004f7bac0ed1920558ed9547623bc9",
+    "tls_smpc/paper/primitives.py": "a3fda4457063e77d592d8b35685d0cfa008d5f9dbee08437d14367eb6ca0e55f",
+    "tls_smpc/paper/session.py": "8880dbd44af0381adc488c0973945d44f79078692fce193ea8a1bfbeaf698051",
+    "tls_smpc/paper/wire.py": "9c607ed96a12c69d9476e09427ddace2c71e2e3bccd169ca6746ca22e90f37ca",
+    "tls_smpc/paper/workload.py": "37038ec3a0f4a4012824ccc5e71db730f69ff62dae79484aa07f8b16471dd55d",
+    "tls_smpc/runtime.py": "fbd5b0b83fb35ddb096f23ddb5f8cd167b37d360423bde8e8f4e3c7039363ea6"
+  }
+}

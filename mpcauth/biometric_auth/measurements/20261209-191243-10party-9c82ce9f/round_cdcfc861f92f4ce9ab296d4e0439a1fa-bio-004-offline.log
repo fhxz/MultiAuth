@@ -1,0 +1,32 @@
+BIO_ENTER machine_setup
+Using statistical security parameter 40
+No proper key material found in Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P3-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P3-10)
+BIO_ENTER field_setup
+Writing to file in Player-Data//10-p-127/
+No proper key material found in Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P3-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P3-10)
+BIO_ENTER field_tuples
+BIO_ENTER dabit_refill 128 229
+BIO_DABIT_BATCH 128 128 35097.9
+BIO_ENTER input_masks
+BIO_ENTER edabit_1
+BIO_EDABIT_FILE 1 1 0.05711 0
+BIO_ENTER edabit_127
+BIO_ENTER dabit_refill 101 101
+BIO_DABIT_BATCH 101 101 32148
+BIO_EDABIT_FILE 127 1 32148.1 578705190
+BIO_DABIT_UNUSED 0
+BIO_ENTER binary_triples
+Significant amount of unused triples of Tinier distorting the benchmark. This protocol has a large minimum batch size, which makes this unavoidable for small programs.
+Significant amount of unused triples of SPDZ gfp distorting the benchmark. For more accurate benchmarks, consider reducing the batch size with --batch-size.
+No proper key material found in Player-Data//Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P3-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P3-10)
+BIO_STAGE binary_triples 1 889.702 13085132
+BIO_STAGE edabit_setup 2 0.059277 0
+BIO_STAGE edabit_write 4 0.052026 0
+BIO_STAGE field_check 1 0.013475 0
+BIO_STAGE field_setup 1 1931.36 136107
+BIO_STAGE field_tuples 1 37160.6 659501542
+BIO_STAGE input_masks 1 2153.4 9421952
+BIO_STAGE machine_setup 1 4692.91 165195
+BIO_STAGE native_domains_and_final_checks 1 2389.03 136971
+BIO_STAGE standalone_bits 2 32148.1 578705190
+BIO_OFFLINE_SENT_BYTES=1261152089

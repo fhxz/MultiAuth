@@ -1,0 +1,1 @@
+/usr/bin/c++ -fPIC  -march=native -O3 -DNDEBUG -O3 -shared -Wl,-soname,libjsoncpp.so.25 -o ../../../../lib/libjsoncpp.so.1.9.5 CMakeFiles/jsoncpp_lib.dir/json_reader.cpp.o CMakeFiles/jsoncpp_lib.dir/json_value.cpp.o CMakeFiles/jsoncpp_lib.dir/json_writer.cpp.o  /usr/lib/x86_64-linux-gnu/libcrypto.so 

@@ -1,0 +1,1 @@
+{"bases":[{"base_port":35000,"participant_id":"node-1"},{"base_port":35000,"participant_id":"node-2"},{"base_port":35000,"participant_id":"node-3"}],"cluster_digest":"20fc61e1f1e7a17a50bc777fa58a52ed61708c645edb1ec3fcd205c65b09d5e8","schema":"tls-smpc-emp-port-map/v1"}

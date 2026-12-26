@@ -1,0 +1,48 @@
+BIO_ENTER machine_setup
+Using statistical security parameter 40
+No proper key material found in Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P7-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-B-64-fe9921394c99b45129ac41210fecc46e6277d1ca-P7-10)
+BIO_ENTER field_setup
+Writing to file in Player-Data//10-p-127/
+No proper key material found in Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P7-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-p-127-3a267d6f3e80be9c532f07a7160a2042ddcbc5-P7-10)
+BIO_ENTER field_tuples
+BIO_ENTER dabit_refill 128 997
+BIO_DABIT_BATCH 128 128 37061.3
+BIO_ENTER input_masks
+BIO_ENTER edabit_1
+BIO_EDABIT_FILE 1 1 0.100275 0
+BIO_ENTER edabit_127
+BIO_ENTER limb_refill
+BIO_ENTER dabit_refill 128 869
+BIO_DABIT_BATCH 128 128 37135.9
+BIO_ENTER dabit_refill 128 741
+BIO_DABIT_BATCH 128 128 39717.6
+BIO_ENTER dabit_refill 128 613
+BIO_DABIT_BATCH 128 128 38513.5
+BIO_ENTER dabit_refill 128 485
+BIO_DABIT_BATCH 128 128 41120.3
+BIO_ENTER dabit_refill 128 357
+BIO_DABIT_BATCH 128 128 39850
+BIO_ENTER dabit_refill 128 229
+BIO_DABIT_BATCH 128 128 38822.9
+BIO_ENTER dabit_refill 101 101
+BIO_DABIT_BATCH 101 101 37213.9
+BIO_EDABIT_FILE 127 257 2.45244e+06 30498002725
+BIO_DABIT_UNUSED 0
+BIO_ENTER binary_triples
+Significant amount of unused triples of SPDZ gfp distorting the benchmark. For more accurate benchmarks, consider reducing the batch size with --batch-size.
+No proper key material found in Player-Data//Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P7-10, generating from scratch (cannot read from Player-Data//Mascot-Secrets-2-128-9a50bc35c6c9cc217be9a7ddd86266d523b22990-P7-10)
+BIO_STAGE binary_triples 1 94901.9 1595813287
+BIO_STAGE edabit_setup 2 0.10264 0
+BIO_STAGE edabit_write 260 2.30722 0
+BIO_STAGE field_check 1 0.021255 0
+BIO_STAGE field_setup 1 2435.52 136107
+BIO_STAGE field_tuples 1 38548.3 659501542
+BIO_STAGE input_masks 1 2203.5 9421952
+BIO_STAGE limb_assembly 1024 2.73547 0
+BIO_STAGE limb_cached 1023 2.97273 0
+BIO_STAGE limb_completion 256 235161 3667786485
+BIO_STAGE limb_refill 1 2.18006e+06 26248903194
+BIO_STAGE machine_setup 1 5195.77 165195
+BIO_STAGE native_domains_and_final_checks 1 2401.09 136971
+BIO_STAGE standalone_bits 2 37214 581313046
+BIO_OFFLINE_SENT_BYTES=32763177779

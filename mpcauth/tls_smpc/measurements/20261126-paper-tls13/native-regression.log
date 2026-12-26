@@ -1,0 +1,16 @@
+test_binding_failure_burns_lane (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_binding_failure_burns_lane) ... ok
+test_cancel_interrupts_persistent_online_wait (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_cancel_interrupts_persistent_online_wait) ... ok
+test_expired_job_does_not_reset_ot_stream (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_expired_job_does_not_reset_ot_stream) ... ok
+test_multiple_prepared_slots_do_not_reuse_busy_lane (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_multiple_prepared_slots_do_not_reuse_busy_lane) ... ok
+test_persistent_aead_success_then_bad_tag_burns_context (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_persistent_aead_success_then_bad_tag_burns_context) ... ok
+test_three_party_same_process_new_material_multiple_rounds (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_three_party_same_process_new_material_multiple_rounds) ... ok
+test_two_and_four_parties (tls_smpc.tests.test_runtime.RuntimeIntegrationTests.test_two_and_four_parties) ... ok
+test_public_values_do_not_change_prepared_circuit_but_change_operation (tls_smpc.tests.test_prepared_aead.DynamicAeadCircuitTests.test_public_values_do_not_change_prepared_circuit_but_change_operation) ... ok
+test_three_party_disagreed_public_input_aborts (tls_smpc.tests.test_prepared_aead.PreparedAeadIntegrationTests.test_three_party_disagreed_public_input_aborts) ... ok
+test_three_party_late_nonce_aad_plaintext (tls_smpc.tests.test_prepared_aead.PreparedAeadIntegrationTests.test_three_party_late_nonce_aad_plaintext) ... ok
+test_two_party_late_ciphertext_and_tag (tls_smpc.tests.test_prepared_aead.PreparedAeadIntegrationTests.test_two_party_late_ciphertext_and_tag) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 21.116s
+
+OK

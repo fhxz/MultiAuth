@@ -1,0 +1,128 @@
+{
+  "schema": "paper-tls13-benchmark/v1",
+  "environment": {
+    "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+    "cpu_count": 8,
+    "network": "single-host loopback; no shaping",
+    "orchestration": "independent participant processes",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024"
+  },
+  "protocol": {
+    "profile": "paper-tls13-p256-aes128gcm-sha256-v1",
+    "SMTP": true,
+    "body_bytes": 34,
+    "send_bytes": 165,
+    "reply_bytes": 40,
+    "L": 5,
+    "layout": [
+      [
+        "send",
+        8
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        33
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        30
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        6
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        47
+      ],
+      [
+        "send",
+        41
+      ],
+      [
+        "receive",
+        8
+      ]
+    ],
+    "encrypted_handshake_records": 4,
+    "dkim": false,
+    "author_transcript_identical": false,
+    "statistical_security_bits": 40
+  },
+  "diagnostic": false,
+  "mascot_batch": 1024,
+  "data_prepared_before_connection": true,
+  "warmup_count": 0,
+  "trials": [],
+  "warmups": [],
+  "failures": [
+    {
+      "N": 3,
+      "iteration": 0,
+      "warmup": false,
+      "type": "RuntimeError",
+      "message": "{\"event\": \"phase\", \"N\": 3, \"phase\": \"system_init\", \"seconds\": 3.627953038987471}\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 198, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py\", line 86, in <module>\n    if __name__=='__main__':main()\n                            ^^^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py\", line 84, in main\n    a=p.parse_args();run_node(a.directory,a.home,a.build,a.result)\n                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py\", line 34, in run_node\n    phase('handshake_offline',client.prepare_handshake)\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/node.py\", line 26, in phase\n    with recording(recorder):fn()\n                             ^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/paper/session.py\", line 82, in prepare_handshake\n    self.mesh.agree('ephemeral-commitments',commits)\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py\", line 201, in agree\n    messages = self.exchange(kind, body)\n               ^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py\", line 191, in exchange\n    peer, received = future.result()\n                     ^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/concurrent/futures/_base.py\", line 449, in result\n    return self.__get_result()\n           ^^^^^^^^^^^^^^^^^^^\n  File \"/usr/lib/python3.12/concurrent/futures/_base.py\", line 401, in __get_result\n    raise self._exception\n  File \"/usr/lib/python3.12/concurrent/futures/thread.py\", line 58, in run\n    result = self.fn(*self.args, **self.kwargs)\n             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py\", line 183, in pair\n    self.send(peer, kind, body)\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/transport.py\", line 160, in send\n    encoded = channel.encode(kind, body)\n              ^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/protocol.py\", line 107, in encode\n    validate_body(kind, body)\n  File \"/home/feng/Desktop/My_Project/MultiAuth/Comparision/flock/applications/mpcauth/tls_smpc/coordination/protocol.py\", line 58, in validate_body\n    raise CoordinationError(\"unknown agreement stage\")\ntls_smpc.coordination.protocol.CoordinationError: unknown agreement stage\n"
+    }
+  ],
+  "summary": [],
+  "builds": {
+    "3": {
+      "compiler_report": "WARNING: --prime/-P activates code that usually isn't the most efficient variant. Consider using --field/-F and set the prime only during the actual computation.\nThe chosen prime is particularly inefficient. Consider using a prime that is closer to a power of two, for example, 115792089237316195423570985008687907853269984665640564039457584007913126920193.\nDefault bit length for compilation: 254\nDefault security parameter for compilation: 40\nCompiling file p256_sum.mpc\nWriting to Programs/Schedules/p256_sum-3.sch\nWriting to Programs/Bytecode/p256_sum-3-0.bc\nHash: 8889620af64eff8346faa170bf9cfeb51f58a20f75ea1fd55648f1ec19ee6b80\nProgram requires at most:\n           8 integer inputs from player 0\n           8 integer inputs from player 1\n           8 integer inputs from player 2\n          25 integer opens\n           1 integer inverses\n        1024 integer bits\n        4837 integer triples\n        4837 integer simple multiplications\n          53 virtual machine rounds\n",
+      "programs_digest": "07d5728f2cdd2f69e0e02b7d970b03ee4d903afadc44ca5cdc66670657a867b7",
+      "spec": {
+        "N": 3,
+        "compiler": "bac98b691a8e7ceaf8b6ee5855aa5316f71880c58a140b472a9e5a5faecd12bd",
+        "runtime": [
+          "74d42405b3466bbe9b92b573d80d05606ca99104a9d5876cbe74f93289143634",
+          "935a63b44c8958321b554301c1c29531212ee61450f10e56c3ce523ee55806a4"
+        ],
+        "source": "aa07d868e1f27779dccdca4979a6363298c43b16c6a2a443df0d31bc65c5223e"
+      },
+      "native_sha256": "6c39948209d950f693b1e41a4e31f5196bc4b5afbdafda10a522b87478418c99",
+      "libspdz_sha256": "a9ba1a03a7c9b1df9759cbf78cd569c38d6699fbeb8844a3aeb5dc71543f1bc5"
+    }
+  },
+  "source_sha256": {
+    "emp-agmpc/emp-agmpc/mpc.h": "ce86c1d9df0bbdf7e690203ae7dbd68509c484773ec3aabdb7fc865044773660",
+    "tls_smpc/coordination/transport.py": "9d9deac1301e0d92f8a6b44371555be2a34e15b2b085bfcddbc6b960a040fff5",
+    "tls_smpc/native/crypto/aes128.cpp": "9480fd14c9b3fe918ef4fae54df741bfa00a66a873f5293ecb9047aa758cced2",
+    "tls_smpc/native/crypto/aes128.h": "4b271bc931c2724c4b013d68d3419f13a908a4128c8673f1c702e5d3ad65e9b6",
+    "tls_smpc/native/crypto/aes_sbox.h": "afcc09464b711e47afe5408e7f7a7dca465f473d6374b264929270466f809aea",
+    "tls_smpc/native/crypto/boolean.h": "aed22c30c76df29f8f3496e529d65a9e173d400975bb06d52fc3eab850579d74",
+    "tls_smpc/native/crypto/circuit.cpp": "e755b6136a047e89c495beff647572774a1b980ecbf2e74941697b5870a8cfb7",
+    "tls_smpc/native/crypto/circuit.h": "6c98c0b21f953c99682e627839711f5c00f8b334daebaf192e08a313b1be5c41",
+    "tls_smpc/native/crypto/gcm.cpp": "0a865f57156600ba9e932bd864966ee7deedec268b4bd0e4981c4238298417a6",
+    "tls_smpc/native/crypto/gcm.h": "e086bf0a50d6193e684f0e4315193b75f161504d239e020925c1fb3ad5918910",
+    "tls_smpc/native/crypto/key_exchange/p256_sum.mpc": "aa07d868e1f27779dccdca4979a6363298c43b16c6a2a443df0d31bc65c5223e",
+    "tls_smpc/native/crypto/paper_aes.h": "3cf847697d520d1dcc88d6a459ceede84eb2661f3d5ee752cf064e066bf25103",
+    "tls_smpc/native/metrics.h": "760b879ffef3f97663b1a5cb5aa292a5846503d35297db36c28db9f65bbb8840",
+    "tls_smpc/native/smoke_test.cpp": "3b88cccac1739b4618c4e618da4c2ed01f6873600481a0ccbba8d668cbfc873e",
+    "tls_smpc/native_backend.py": "be1fa13b5c34e855f691daa586289bc9f571af365f7f2dfbe680de0b89acfeae",
+    "tls_smpc/paper/__init__.py": "819d91a0d00961abf1773e22f53ed01baaa86a1c08fe149e0df2f310595ab7e6",
+    "tls_smpc/paper/benchmark.py": "0889bbef5d000847ffc22fcdf3adc7531c68f542e69b438f4ceab358bd8f7f34",
+    "tls_smpc/paper/ec.py": "c25f1cb720027b1e80cf16c2c78a45515fe3d05c5e2fb3e515a0aac3798b99fc",
+    "tls_smpc/paper/ecdhe.py": "909e1920366d2a43cbe278adca66505bc187beb19c2561831a906c229c5eb568",
+    "tls_smpc/paper/node.py": "3c3039162fa6452455188f5315364ab39a004f7bac0ed1920558ed9547623bc9",
+    "tls_smpc/paper/primitives.py": "a3fda4457063e77d592d8b35685d0cfa008d5f9dbee08437d14367eb6ca0e55f",
+    "tls_smpc/paper/session.py": "81df7f1e87869546a8977696a401ad4707f0d046f18ece41d4657519e08e12e4",
+    "tls_smpc/paper/wire.py": "9c607ed96a12c69d9476e09427ddace2c71e2e3bccd169ca6746ca22e90f37ca",
+    "tls_smpc/paper/workload.py": "37038ec3a0f4a4012824ccc5e71db730f69ff62dae79484aa07f8b16471dd55d",
+    "tls_smpc/runtime.py": "fbd5b0b83fb35ddb096f23ddb5f8cd167b37d360423bde8e8f4e3c7039363ea6"
+  }
+}

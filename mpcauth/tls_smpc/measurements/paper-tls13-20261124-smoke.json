@@ -1,0 +1,303 @@
+{
+  "schema": "paper-tls13-benchmark/v1",
+  "environment": {
+    "platform": "Linux-6.8.0-149-generic-x86_64-with-glibc2.39",
+    "cpu_count": 8,
+    "network": "single-host loopback; no shaping",
+    "orchestration": "independent participant processes",
+    "openssl": "OpenSSL 3.0.13 30 Jan 2024"
+  },
+  "protocol": {
+    "profile": "paper-tls13-p256-aes128gcm-sha256-v1",
+    "SMTP": true,
+    "body_bytes": 34,
+    "send_bytes": 165,
+    "reply_bytes": 40,
+    "L": 5,
+    "layout": [
+      [
+        "send",
+        8
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        33
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        30
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        6
+      ],
+      [
+        "receive",
+        8
+      ],
+      [
+        "send",
+        47
+      ],
+      [
+        "send",
+        41
+      ],
+      [
+        "receive",
+        8
+      ]
+    ],
+    "encrypted_handshake_records": 4,
+    "dkim": false,
+    "author_transcript_identical": false,
+    "statistical_security_bits": 40
+  },
+  "warmup_count": 0,
+  "trials": [
+    {
+      "N": 2,
+      "nodes": [
+        {
+          "participant_id": "node-1",
+          "phases": {
+            "data_offline": {
+              "metrics": {},
+              "wall_seconds": 4.767576357990038
+            },
+            "data_online": {
+              "metrics": {
+                "prepared.emp.incomplete_jobs": 0,
+                "prepared.emp.independent_bits.seconds": 0.041373073,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.023080575,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 3.23334065,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.measured_jobs": 11,
+                "prepared.emp.online.seconds": 0.13019933399999997,
+                "prepared.emp.online.sent_bytes": 3982962,
+                "prepared.emp.phase_barrier_jobs": 11,
+                "prepared.emp.preprocess_dependent.seconds": 1.3638408640000002,
+                "prepared.emp.preprocess_dependent.sent_bytes": 299346,
+                "prepared.emp.preprocess_independent.seconds": 3.2995907280000005,
+                "prepared.emp.preprocess_independent.sent_bytes": 43101267,
+                "prepared.emp.setup.seconds": 0.002365493,
+                "prepared.emp.setup.sent_bytes": 231,
+                "prepared.emp.setup_buffers.seconds": 0.000501624,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.emp.transport.seconds": 31.463620315,
+                "prepared.emp.transport.sent_bytes": 47385918,
+                "prepared.public_plan.seconds": 0.04169316397747025
+              },
+              "wall_seconds": 0.34958981300587766
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.offline.seconds": 148.94374852601322
+              },
+              "wall_seconds": 172.35145248001209
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0717846,
+                "mascot.preprocess.seconds": 0.000116595,
+                "mascot.sent_bytes_reported": 456428.0,
+                "paper.mascot.online.seconds": 0.33893109200289473,
+                "prepared.emp.incomplete_jobs": 0,
+                "prepared.emp.independent_bits.seconds": 0.19929935200000004,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.069750298,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 15.710329309999999,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.measured_jobs": 5,
+                "prepared.emp.online.seconds": 0.126805684,
+                "prepared.emp.online.sent_bytes": 643246,
+                "prepared.emp.phase_barrier_jobs": 5,
+                "prepared.emp.preprocess_dependent.seconds": 6.840007620000001,
+                "prepared.emp.preprocess_dependent.sent_bytes": 2381072,
+                "prepared.emp.preprocess_independent.seconds": 15.980884842999998,
+                "prepared.emp.preprocess_independent.sent_bytes": 269659635,
+                "prepared.emp.setup.seconds": 0.007721656000000001,
+                "prepared.emp.setup.sent_bytes": 105,
+                "prepared.emp.setup_buffers.seconds": 0.0003561850000000001,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.emp.transport.seconds": 48.472920976999994,
+                "prepared.emp.transport.sent_bytes": 272685018,
+                "prepared.public_plan.seconds": 0.24006489501334727
+              },
+              "wall_seconds": 0.8332936220103875
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 0.6801664690137841
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.001291313994443044
+            }
+          }
+        },
+        {
+          "participant_id": "node-2",
+          "phases": {
+            "data_offline": {
+              "metrics": {},
+              "wall_seconds": 4.767229620978469
+            },
+            "data_online": {
+              "metrics": {
+                "prepared.emp.incomplete_jobs": 0,
+                "prepared.emp.independent_bits.seconds": 0.04124982199999999,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.022740558,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 3.229265351,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.measured_jobs": 11,
+                "prepared.emp.online.seconds": 0.130846364,
+                "prepared.emp.online.sent_bytes": 4558450,
+                "prepared.emp.phase_barrier_jobs": 11,
+                "prepared.emp.preprocess_dependent.seconds": 1.363918598,
+                "prepared.emp.preprocess_dependent.sent_bytes": 19432146,
+                "prepared.emp.preprocess_independent.seconds": 3.299608404,
+                "prepared.emp.preprocess_independent.sent_bytes": 42503367,
+                "prepared.emp.setup.seconds": 0.002702829,
+                "prepared.emp.setup.sent_bytes": 231,
+                "prepared.emp.setup_buffers.seconds": 0.00036271299999999997,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.emp.transport.seconds": 31.463784567999998,
+                "prepared.emp.transport.sent_bytes": 66496306,
+                "prepared.public_plan.seconds": 0.04013443196890876
+              },
+              "wall_seconds": 0.3496679679956287
+            },
+            "handshake_offline": {
+              "metrics": {
+                "paper.mascot.offline.seconds": 148.94376822700724
+              },
+              "wall_seconds": 172.3515692980145
+            },
+            "handshake_online": {
+              "metrics": {
+                "mascot.incomplete_jobs": 0,
+                "mascot.measured_jobs": 1,
+                "mascot.online.seconds": 0.0717825,
+                "mascot.preprocess.seconds": 0.000101734,
+                "mascot.sent_bytes_reported": 456428.0,
+                "paper.mascot.online.seconds": 0.33159938600147143,
+                "prepared.emp.incomplete_jobs": 0,
+                "prepared.emp.independent_bits.seconds": 0.18509896200000003,
+                "prepared.emp.independent_bits.sent_bytes": 0,
+                "prepared.emp.independent_check.seconds": 0.08135920800000002,
+                "prepared.emp.independent_check.sent_bytes": 0,
+                "prepared.emp.independent_triples.seconds": 15.656235189,
+                "prepared.emp.independent_triples.sent_bytes": 0,
+                "prepared.emp.measured_jobs": 5,
+                "prepared.emp.online.seconds": 0.113633151,
+                "prepared.emp.online.sent_bytes": 604846,
+                "prepared.emp.phase_barrier_jobs": 5,
+                "prepared.emp.preprocess_dependent.seconds": 6.840138148,
+                "prepared.emp.preprocess_dependent.sent_bytes": 154758160,
+                "prepared.emp.preprocess_independent.seconds": 15.980837452000001,
+                "prepared.emp.preprocess_independent.sent_bytes": 265903474,
+                "prepared.emp.setup.seconds": 0.009278556000000002,
+                "prepared.emp.setup.sent_bytes": 105,
+                "prepared.emp.setup_buffers.seconds": 0.000341102,
+                "prepared.emp.setup_buffers.sent_bytes": 0,
+                "prepared.emp.setup_ot.seconds": 0.0,
+                "prepared.emp.setup_ot.sent_bytes": 0,
+                "prepared.emp.transport.seconds": 48.473014672999994,
+                "prepared.emp.transport.sent_bytes": 421267545,
+                "prepared.public_plan.seconds": 0.24653851299080998
+              },
+              "wall_seconds": 0.8332914679776877
+            },
+            "system_init": {
+              "metrics": {},
+              "wall_seconds": 0.5186528920021374
+            },
+            "tcp_starttls": {
+              "metrics": {},
+              "wall_seconds": 0.0014196370029821992
+            }
+          }
+        }
+      ],
+      "peer": {
+        "verified": true,
+        "send_bytes": 165,
+        "body_bytes": 34,
+        "reply_bytes": 40,
+        "version": "TLSv1.3",
+        "cipher": "TLS_AES_128_GCM_SHA256"
+      },
+      "reply_verified": true,
+      "wall_seconds": {
+        "data_offline": 4.767576357990038,
+        "data_online": 0.3496679679956287,
+        "handshake_offline": 172.3515692980145,
+        "handshake_online": 0.8332936220103875,
+        "system_init": 0.6801664690137841,
+        "tcp_starttls": 0.0014196370029821992
+      },
+      "iteration": 0,
+      "binary_sha256": "d2b5e38040dea225ef806e197d1a7c1d255921a2a50f70db5f8dbf03236872ed"
+    }
+  ],
+  "warmups": [],
+  "failures": [],
+  "summary": [
+    {
+      "N": 2,
+      "samples": 1,
+      "phases": {
+        "data_offline": {
+          "mean": 4.767576357990038,
+          "stdev": null
+        },
+        "data_online": {
+          "mean": 0.3496679679956287,
+          "stdev": null
+        },
+        "handshake_offline": {
+          "mean": 172.3515692980145,
+          "stdev": null
+        },
+        "handshake_online": {
+          "mean": 0.8332936220103875,
+          "stdev": null
+        },
+        "system_init": {
+          "mean": 0.6801664690137841,
+          "stdev": null
+        },
+        "tcp_starttls": {
+          "mean": 0.0014196370029821992,
+          "stdev": null
+        }
+      }
+    }
+  ]
+}

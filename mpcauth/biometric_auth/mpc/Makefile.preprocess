@@ -1,0 +1,5 @@
+# Include after the pinned MP-SPDZ Makefile to inherit its build configuration.
+.DELETE_ON_ERROR:
+BIO_SRC := $(dir $(abspath $(lastword $(MAKEFILE_LIST))))
+$(BIO_OUT): $(BIO_SRC)preprocess.cpp $(VM) $(TINIER) $(MINI_OT)
+	$(CXX) $(CFLAGS) -o $@ $^ $(LDLIBS) $(SHAREDLIB)

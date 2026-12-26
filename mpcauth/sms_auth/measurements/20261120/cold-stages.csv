@@ -1,0 +1,3 @@
+kind,warmup,offline_seconds,online_seconds,request_to_delivery_seconds,recipient_seconds,response_to_result_seconds,accepted,replay_rejected
+registration,False,15.510337562009227,89.3986423430033,89.2836675470171,0.043777975981356576,0.07101225401856937,True,True
+authentication,False,16.437512452015653,91.07278257998405,90.96224334000726,0.043720266985474154,0.06669347497518174,True,True

@@ -1,0 +1,13 @@
+{
+  "schema": "bio-mpc-policy/v1",
+  "dimension": 128,
+  "fraction_bits": 16,
+  "component_bound": 8,
+  "modulus": "170141183460469231731687303715884105727",
+  "rounding": "half_even",
+  "distance_threshold": "0.6",
+  "comparison": "squared_distance_strict_lt",
+  "backend": "mascot",
+  "backend_version": "0.4.3",
+  "statistical_security": 40
+}

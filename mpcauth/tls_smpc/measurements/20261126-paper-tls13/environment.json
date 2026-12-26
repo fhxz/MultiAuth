@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-26",
+  "platform": "Linux-6.8.0-151-generic-x86_64-with-glibc2.39",
+  "logical_cpus": 8,
+  "cpu_model": "12th Gen Intel(R) Core(TM) i7-12700",
+  "memory_total": "MemTotal:       16328708 kB",
+  "network": "single-host loopback, no shaping",
+  "trial_policy": "one successful full transaction per N; reuse historical N=2,3,4; current revision N=5",
+  "standard_deviation": null
+}

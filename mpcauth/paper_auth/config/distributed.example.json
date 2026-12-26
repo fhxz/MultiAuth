@@ -1,0 +1,36 @@
+{
+  "schema": "paper-auth-cluster/v3",
+  "server_count": 3,
+  "servers": [
+    {
+      "server_id": "server-001",
+      "server_index": 1,
+      "host": "192.168.1.101",
+      "listen_host": "0.0.0.0",
+      "port": 25000,
+      "tls_server_name": "server-001.example.test",
+      "peer_control_port": 25200,
+      "mpc_base_port": 27000
+    },
+    {
+      "server_id": "server-002",
+      "server_index": 2,
+      "host": "192.168.1.102",
+      "listen_host": "0.0.0.0",
+      "port": 25000,
+      "tls_server_name": "server-002.example.test",
+      "peer_control_port": 25200,
+      "mpc_base_port": 27000
+    },
+    {
+      "server_id": "server-003",
+      "server_index": 3,
+      "host": "192.168.1.103",
+      "listen_host": "0.0.0.0",
+      "port": 25000,
+      "tls_server_name": "server-003.example.test",
+      "peer_control_port": 25200,
+      "mpc_base_port": 27000
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# X.509 parsing and TLS RSA signature verification; certificate paths use OpenSSL 3.
+cryptography>=41

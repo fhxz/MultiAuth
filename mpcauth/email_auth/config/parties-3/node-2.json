@@ -1,0 +1,7 @@
+{
+  "schema": "email-auth-node/v1",
+  "deployment_file": "deployment.json",
+  "tls_node_file": "node-2.tls.json",
+  "mascot_transport_file": "runtime/mascot-transport.json",
+  "mascot_credentials_dir": "runtime/node-2/mascot"
+}

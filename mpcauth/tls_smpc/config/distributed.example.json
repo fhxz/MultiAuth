@@ -1,0 +1,11 @@
+{
+  "schema": "tls-smpc-cluster/v1",
+  "cluster_id": "distributed-tls-smpc",
+  "participation": "all",
+  "relay_id": "node-1",
+  "participants": [
+    {"id": "node-1", "index": 1, "host": "192.0.2.11", "control_port": 31000, "mpc_port": 31001, "tls_server_name": "node-1.example.test"},
+    {"id": "node-2", "index": 2, "host": "192.0.2.12", "control_port": 31000, "mpc_port": 31001, "tls_server_name": "node-2.example.test"},
+    {"id": "node-3", "index": 3, "host": "192.0.2.13", "control_port": 31000, "mpc_port": 31001, "tls_server_name": "node-3.example.test"}
+  ]
+}

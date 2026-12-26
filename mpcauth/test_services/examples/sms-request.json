@@ -1,0 +1,5 @@
+{
+  "request_id": "sms-demo-001",
+  "phone_number": "+12025550123",
+  "message": "MPCAuth local test challenge: 0123456789abcdef0123456789abcdef"
+}

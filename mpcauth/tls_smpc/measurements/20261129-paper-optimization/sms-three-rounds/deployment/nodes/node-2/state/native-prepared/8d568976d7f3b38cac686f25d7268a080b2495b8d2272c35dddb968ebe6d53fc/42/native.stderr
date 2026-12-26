@@ -1,0 +1,11 @@
+TLS_SMPC_PHASE_BARRIERS v1
+TLS_SMPC_METRIC {"phase":"setup","seconds":0.000270571,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"preprocess_independent","seconds":0.81808321100000003,"sent_bytes":11725088}
+TLS_SMPC_METRIC {"phase":"preprocess_dependent","seconds":0.29206857000000003,"sent_bytes":4014080}
+TLS_SMPC_METRIC {"phase":"setup_ot","seconds":0.0,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"setup_buffers","seconds":2.8334e-05,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"independent_triples","seconds":0.80109545999999998,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"independent_bits","seconds":0.0096596110000000002,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"independent_check","seconds":0.0067923549999999999,"sent_bytes":0}
+TLS_SMPC_METRIC {"phase":"online","seconds":0.027975851999999999,"sent_bytes":1233536}
+TLS_SMPC_METRIC {"phase":"transport","seconds":5.4552851320000002,"sent_bytes":16973088}

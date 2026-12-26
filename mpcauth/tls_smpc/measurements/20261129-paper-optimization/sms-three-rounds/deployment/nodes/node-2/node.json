@@ -1,0 +1,1 @@
+{"cert_file":"node.pem","gateway_ca_file":"gateway-ca.pem","key_file":"node.key","listen_host":"0.0.0.0","participant_id":"node-2","peer_ca_file":"peer-ca.pem","schema":"tls-smpc-node/v1","state_dir":"state"}

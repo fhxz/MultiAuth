@@ -1,0 +1,105 @@
+{"event": "system_init", "seconds": 2.5110342990374193}
+{"event": "handshake_offline", "seconds": 69.75318295898614}
+{"event": "registration_offline", "seconds": 35.04773850599304}
+{"event": "tls_online_setup", "seconds": 1.2474907449795865}
+{"event": "registration_online", "seconds": 2.44794148998335}
+{"event": "authentication_offline", "seconds": 28.840871474996675}
+{"event": "authentication_online", "seconds": 1.1290203760145232}
+{"event": "authentication_offline", "seconds": 29.78277618897846}
+{"event": "authentication_online", "seconds": 1.1670638560317457}
+{"event": "authentication_offline", "seconds": 28.847481968987267}
+{"event": "authentication_online", "seconds": 1.157878469035495}
+{
+  "schema": "sms-prototype-benchmark/v1",
+  "parties": 3,
+  "tls_mode": "established",
+  "tls_version": "TLS1.3",
+  "cipher": "TLS_AES_128_GCM_SHA256",
+  "delivery": "simulated",
+  "human_input_seconds": null,
+  "system_init_seconds": 2.5110342990374193,
+  "runtime_mode": "persistent",
+  "tls_setup_seconds": 1.2474907449795865,
+  "teardown_seconds": 0.08416717202635482,
+  "application_preprocessing_offline": true,
+  "samples": [
+    {
+      "kind": "registration",
+      "round_id": "ced3d8d00444d17cc31757d5dc724b99566a9c999f72e9d24be62c7e1962cbf2",
+      "warmup": false,
+      "offline_seconds": 35.04773850599304,
+      "online_seconds": 2.44794148998335,
+      "accepted": true,
+      "replay_rejected": true,
+      "request_to_delivery_seconds": 1.0627826030249707,
+      "recipient_seconds": 0.07165001798421144,
+      "response_to_result_seconds": 0.06544490199303254
+    },
+    {
+      "kind": "authentication",
+      "round_id": "969f37c7e28f0787904a90f285046b3254ef0dc63b315c577f47d0d6b82b7c1f",
+      "warmup": false,
+      "offline_seconds": 28.840871474996675,
+      "online_seconds": 1.1290203760145232,
+      "accepted": true,
+      "replay_rejected": true,
+      "request_to_delivery_seconds": 0.9900559280067682,
+      "recipient_seconds": 0.07379221403971314,
+      "response_to_result_seconds": 0.06500947999302298
+    },
+    {
+      "kind": "authentication",
+      "round_id": "3931730f908636eaed8c2f18f6d2c84efb3861b485da9b1642379a1c7991c9a8",
+      "warmup": false,
+      "offline_seconds": 29.78277618897846,
+      "online_seconds": 1.1670638560317457,
+      "accepted": true,
+      "replay_rejected": true,
+      "request_to_delivery_seconds": 1.0435101200127974,
+      "recipient_seconds": 0.057032323034945875,
+      "response_to_result_seconds": 0.06636655802140012
+    },
+    {
+      "kind": "authentication",
+      "round_id": "c66fa2963325aa144de483e584de7d283f829c6f24034baa19ef665733169bab",
+      "warmup": false,
+      "offline_seconds": 28.847481968987267,
+      "online_seconds": 1.157878469035495,
+      "accepted": true,
+      "replay_rejected": true,
+      "request_to_delivery_seconds": 1.0329939129878767,
+      "recipient_seconds": 0.05854466499295086,
+      "response_to_result_seconds": 0.06617872702190652
+    }
+  ],
+  "complete": true,
+  "tls_backend": "paper13",
+  "handshake_offline_seconds": 69.75318295898614,
+  "diagnostic": false,
+  "registration_includes_connection": true,
+  "mascot_batch": 1024,
+  "authentication": {
+    "offline_seconds": {
+      "n": 3,
+      "mean": 29.157043210987467,
+      "median": 28.847481968987267,
+      "p95": 29.78277618897846,
+      "stdev": 0.5419107347772387,
+      "minimum": 28.840871474996675,
+      "maximum": 29.78277618897846
+    },
+    "online_seconds": {
+      "n": 3,
+      "mean": 1.151320900360588,
+      "median": 1.157878469035495,
+      "p95": 1.1670638560317457,
+      "stdev": 0.0198513947406673,
+      "minimum": 1.1290203760145232,
+      "maximum": 1.1670638560317457
+    }
+  },
+  "request_bytes": 499,
+  "reply_bytes": 108,
+  "records_per_authentication": 14,
+  "validated_prepared_jobs_per_node": 73
+}

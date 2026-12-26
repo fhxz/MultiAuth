@@ -1,0 +1,75 @@
+{
+  "schema": "email-auth-deployment/v1",
+  "deployment_id": "941d406beb58fdf23625d397028d32d0ad85d3d53b081fa2595e5d073782938f",
+  "cluster": {
+    "schema": "tls-smpc-cluster/v1",
+    "cluster_id": "local-email-experiment",
+    "participation": "all",
+    "relay_id": "node-1",
+    "participants": [
+      {
+        "id": "node-1",
+        "index": 1,
+        "host": "127.0.0.1",
+        "control_port": 41000,
+        "mpc_port": 41001,
+        "tls_server_name": "node-1.example.test"
+      },
+      {
+        "id": "node-2",
+        "index": 2,
+        "host": "127.0.0.1",
+        "control_port": 41002,
+        "mpc_port": 41003,
+        "tls_server_name": "node-2.example.test"
+      },
+      {
+        "id": "node-3",
+        "index": 3,
+        "host": "127.0.0.1",
+        "control_port": 41004,
+        "mpc_port": 41005,
+        "tls_server_name": "node-3.example.test"
+      }
+    ]
+  },
+  "target": {
+    "host": "127.0.0.1",
+    "port": 2525,
+    "server_name": "mail.example.test",
+    "connection_mode": "smtp_starttls",
+    "tls_profile": "tls12-ecdhe-rsa-aes128-gcm-sha256-mfl512-v1"
+  },
+  "mail": {
+    "schema": "email-auth-mail/v1",
+    "template": "email-auth-text/v1",
+    "address_encoding": "fixed-length-ascii/v1",
+    "address_bytes": 18,
+    "sender_address": "mpcauth@sender.example.test",
+    "ehlo_name": "sender.example.test",
+    "challenge_bytes": 32,
+    "challenge_encoding": "lowercase-hex/v1",
+    "response_bytes": 32,
+    "response_algorithm": "hmac-sha256",
+    "response_message_encoding": "participant-index-u32be/v1"
+  },
+  "emp_transport": {
+    "schema": "tls-smpc-emp-port-map/v1",
+    "cluster_digest": "d94301713960983137d9bfc21f4e4e5ebfe6b968841b4c01b830112fc1bfdc99",
+    "bases": [
+      {
+        "participant_id": "node-1",
+        "base_port": 35000
+      },
+      {
+        "participant_id": "node-2",
+        "base_port": 35000
+      },
+      {
+        "participant_id": "node-3",
+        "base_port": 35000
+      }
+    ]
+  },
+  "timeout_seconds": 600.0
+}
